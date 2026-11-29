@@ -50,7 +50,7 @@ flowchart TD
     end
 
     subgraph Client["6. Client Browser Execution"]
-        Browser["User Browser Execution\n- MapLibre GL JS (WebGL / GPU rendering)\n- Streams .pmtiles on demand\n- Direct queries to public REST APIs (USGS, NOAA, NIFC)"]
+        Browser["User Browser Execution\n- MapLibre GL JS (WebGL / GPU rendering)\n- Streams .pmtiles & remote COGs via HTTP Range\n- Direct queries to public APIs (USGS, NOAA, NIFC, BCWS)"]
     end
 
     Concurrency --> CI

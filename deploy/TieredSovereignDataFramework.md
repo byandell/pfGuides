@@ -6,27 +6,7 @@ Using `https://byandell.github.io/DocumentTools/github/serverless.html`, explain
 
 ## Response
 
-Ran list workspace and workflows · Exited with code 1
-Ran explore repository structure
-Ran check git remotes and branches
-Ran check for local DocumentTools · Exited with code 1
-Searched site:byandell.github.io/DocumentTools "serverless"
-Searched "byandell.github.io/DocumentTools" OR "DocumentTools" "serverless"
-Ran fetch serverless documentation
-Ran fetch serverless documentation
-Ran parse fetched HTML content · Exited with code 1
-Ran extract headings from HTML
-Ran format HTML text to readable text
-Ran inspect docs/index.html
-Ran read top of README.md
-Ran read bottom of README.md
-Ran check git commit history
-Ran inspect entire git commit graph
-Ran inspect commit 07697c8
-Ran check live site content
-Ran inspect docs/app.js
-
-The deployment model for [TieredSovereignDataFramework](https://github.com/atniclimate/TieredSovereignDataFramework) follows the **serverless interactive website** architecture detailed in the [DocumentTools Serverless Guide](https://byandell.github.io/DocumentTools/github/serverless.html), but utilizes GitHub Pages' zero-build **direct `/docs` deployment** path rather than an automated Node.js/Vite CI pipeline.
+The deployment model for [TieredSovereignDataFramework](https://github.com/atniclimate/TieredSovereignDataFramework) follows **Pattern A: Zero-Build Direct Static Authoring** in the [DocumentTools Serverless Guide](https://byandell.github.io/DocumentTools/github/serverless.html), using GitHub Pages' direct `/docs` deployment path rather than an automated Node.js/Vite CI pipeline.
 
 ---
 
@@ -84,6 +64,6 @@ flowchart LR
 | **Source Directory** | `src/` (TypeScript, modular SCSS, packages) | `docs/` (Vanilla HTML5, CSS3, ES6 JavaScript) |
 | **Build Tooling** | Node.js, `npm`, Vite bundler, `tsc` | None (zero build step or compilation) |
 | **CI/CD Orchestration** | `.github/workflows/deploy.yml` (`actions/deploy-pages`) | GitHub Pages native `main` branch `/docs` publishing |
-| **Dependencies** | Heavy (`package.json`, `package-lock.json`, `node_modules`) | Zero external runtime or build dependencies |
+| **Dependencies** | Heavy (`package.json`, `package-lock.json`, `node_modules`) | Zero JS/build dependencies (Google Fonts loaded externally for typography) |
 | **Delivery Model** | Static CDN hosting via GitHub Pages | Static CDN hosting via GitHub Pages |
-| **Runtime Execution** | Client-side browser (MapLibre WebGL, PMTiles) | Client-side browser (DOM manipulation, Canvas) |
+| **Runtime Execution** | Client-side browser (MapLibre WebGL, PMTiles) | Client-side browser (DOM manipulation, inline SVG, embedded static JS data) |

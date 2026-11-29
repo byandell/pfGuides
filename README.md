@@ -29,6 +29,7 @@ were used:
 as a guide, explain concisely how this repo gets deployed to produce.
 `https://atniclimate.github.io/[repo-name]/`. Avoid duplication of content. Use mermaid for any flowchart.*
 - How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.
+- Check if `../pfGuides/deploy/[repo-name].md` needs updates based on recent changes to this repo.
 
 Websites are `https://atniclimate.github.io/[repo-name]/`;
 repositories are `https://github.com/atniclimate/[repo-name]/`;

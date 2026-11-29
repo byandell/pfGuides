@@ -52,8 +52,8 @@ Everything inside the `site/` directory is tracked and deployed:
 - **Bundled Assets**:
   - **Self-Hosted Typography**: League Spartan and Poppins (`site/assets/fonts/`).
   - **Photography**: Over 130 art-directed, metadata-stripped Pacific Northwest landscape photographs (`site/assets/photos/`).
-  - **GeoBase 3D Viewer**: A local offline CesiumJS runtime with pre-bundled sample terrain, NAIP imagery, and wind vector layers (`site/assets/geobase3d/`).
-  - **Branding & Vector Assets**: ATNI marks, SVG icons, and NOAA ETOPO1 relief textures (`site/assets/img/`).
+  - **GeoBase 3D Viewer**: A local offline CesiumJS runtime (`site/assets/geobase3d/`, lazy-loaded via `IntersectionObserver`) with pre-bundled USGS 3DEP quantized-mesh terrain (stored gzipped and gunzipped client-side via `DecompressionStream("gzip")`), NAIP imagery tiles, and raster PNG wind resource tiles (`wind/{z}/{x}/{y}.png`).
+  - **Branding, Previews & Inline Vectors**: ATNI PNG marks (`site/assets/img/atni-climate.png`, `atni-seal.png`) and the static Policy Sentinel preview still (`site/assets/sentinel/still.jpg`); SVG icons and NOAA ETOPO1 elevation contours are inlined directly in `site/index.html`.
 
 ---
 
@@ -64,7 +64,7 @@ As noted in `.gitignore` and the site's data records:
 1. **The Source Code and Backends of the 9 Applications**:
    TERRA is a portfolio dashboard, not a monorepo. The actual applications reside in separate repositories or environments:
    - **Dynamic Drought Module (DDM)**: Deployed independently at `https://atniclimate.github.io/dynamic-drought-module/` (Source: `atniclimate/dynamic-drought-module`).
-   - **Policy Sentinel**: Deployed independently at `https://atniclimate.github.io/policy-sentinel/` (Source: `atniclimate/policy-sentinel`).
+   - **Policy Sentinel**: Deployed independently at `https://atniclimate.github.io/policy-sentinel/` (Source: `atniclimate/policy-sentinel`). The TERRA page includes an opt-in `<iframe data-load="https://atniclimate.github.io/policy-sentinel/?embed=1">` that loads this live demo only on explicit user click — the sole external web service embedded in the site.
    - **CAST / SHIELD**: Independent repository (`atniclimate/CAST`).
    - **Land Use Analyzer (LUA)**: Independent repository (`atniclimate/land-use-analyzer`).
    - **Community Navigator**: Independent repository (`atniclimate/community-connector`).

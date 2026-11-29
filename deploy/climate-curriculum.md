@@ -6,29 +6,6 @@ Using `https://byandell.github.io/DocumentTools/github/serverless.html`, explain
 
 ## Response
 
-Ran list repository contents
-Analyzed CLAUDE.md:L1-100
-Analyzed CLAUDE.md:L100-114
-Analyzed README.md:L1-73
-Ran fetch serverless documentation
-Ran check for DocumentTools directory · Exited with code 1
-Searched site:byandell.github.io/DocumentTools github serverless
-Searched "byandell" "DocumentTools" OR "Document Digital Tools"
-Searched "byandell.github.io/DocumentTools" serverless
-Ran check git configuration and history
-Ran list directories content
-Analyzed build.py:L1-23
-Ran fetch serverless documentation
-Ran fetch serverless documentation
-Ran parse serverless.html content · Exited with code 1
-Ran extract text outline from serverless.html
-Ran extract middle section of serverless.html
-Ran check for .github directory
-Analyzed check.py:L1-100
-Ran list .claude directory
-Ran list claude skills and workflows
-Ran read cc-release-check skill
-
 Following the serverless static architecture principles described in [DocumentTools: Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html), this repository operates with **zero application backend server** (no active R/Shiny or Python server). GitHub Pages acts as a high-speed static CDN, and all computation and rendering run entirely on the visitor's device.
 
 ---
@@ -39,10 +16,10 @@ Following the serverless static architecture principles described in [DocumentTo
 flowchart TD
     subgraph Dev["1. Local Source & Build"]
         direction TB
-        Src["Editable Sources<br/>• template.html<br/>• columbia_svg.json<br/>• docs/img/ & docs/fonts/"]
-        Build["Python Build Engine<br/>python source/build.py"]
+        Src["Editable Sources<br/>• source/template.html & columbia_svg.json<br/>• curriculum/*.md & source/handout/<br/>• docs/img/ & docs/fonts/"]
+        Build["Python Build Engines<br/>• python source/build.py<br/>• python tools/print_pdf.py & handout.py"]
         Gates["Deterministic Local Gates<br/>• tools/check.py (offline, style, network)<br/>• tools/probe.js (Playwright layout & a11y)"]
-        Dist["Production Bundle<br/>docs/index.html + docs/.nojekyll"]
+        Dist["Production Bundle<br/>docs/index.html, docs/downloads/<br/>+ docs/.nojekyll"]
         Src --> Build --> Dist
         Dist --> Gates
     end
@@ -68,8 +45,9 @@ flowchart TD
 ### Step-by-Step Breakdown
 
 1. **Local Build & Assembly**:
-   - Developers edit the master template in `template.html`.
-   - Running `build.py` injects the map vector geometry from `columbia_svg.json` into the template, compiling the single-file production output to `index.html`.
+   - Developers edit the master workshop template in `source/template.html` and Markdown curriculum sources in `curriculum/`.
+   - Running `python source/build.py` injects the map vector geometry from `source/columbia_svg.json` into the template, compiling the single-file workshop output to `docs/index.html`.
+   - Running `python tools/print_pdf.py` and `python tools/handout.py` (using headless Chrome and PyMuPDF) compiles curriculum Markdown and `source/handout/` assets into printable PDFs and HTML working drafts under `docs/downloads/` (while unapproved print drafts stay in git-ignored `private/`).
 
 2. **Deterministic Quality Gates**:
    - Before committing, `check.py` verifies strict constraints: no external CDNs or network calls, no missing local media, correct slide IDs, and ATNI editorial style rules.
@@ -90,7 +68,7 @@ flowchart TD
 
 | Architectural Layer | Dynamic Drought Module (in `serverless.html`) | Climate Curriculum (this repo) |
 | --- | --- | --- |
-| **Build Toolchain** | Node.js, TypeScript, Vite, `npm run build` | Python (`build.py`) |
-| **Output Directory** | Ephemeral `dist/` | Tracked `docs/` directory |
+| **Build Toolchain** | Node.js, TypeScript, Vite, `npm run build` | Python (`source/build.py`, `tools/print_pdf.py`, `tools/handout.py`) |
+| **Output Directory** | Ephemeral `dist/` | Tracked `docs/` directory (`index.html`, `downloads/`, `img/`, `fonts/`) |
 | **Deployment Mechanism** | GitHub Actions (`deploy.yml` with OIDC) | Native GitHub Pages (`main:/docs` with `.nojekyll`) |
-| **Data & Assets** | Bundled PMTiles & public REST APIs | Self-contained inline SVG, local fonts, and images |
+| **Data & Assets** | Bundled PMTiles & public REST APIs | Self-contained inline SVG, local fonts/images, and static PDF/HTML downloads |
