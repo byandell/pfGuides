@@ -34,6 +34,9 @@ as a guide, explain concisely how this repo gets deployed.
 Websites are `https://atniclimate.github.io/[repo-name]/`;
 repositories are `https://github.com/atniclimate/[repo-name]/`;
 documentation lives in `deploy/[repo-name].md` and `access/[repo-name].md`.
+One repo, `ocr-engine-next`, is not included in this table
+as it is a private repo. However, it is useful to examine
+how it keeps material private for sovereignty reasons.
 
 | Website | Deploy | Access |
 | --- | --- | --- |
