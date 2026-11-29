@@ -14,15 +14,13 @@ based on discussion with and repos of Patrick Freeland.
 - [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
 - [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
 - [Access Data](https://byandell.github.io/DocumentTools/datasci/access.html)
+- [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign.html)
 
-Patrick's [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/) is also cited in
-
-- [Data Sciences: Data Sovereignty](https://byandell.github.io/DocumentTools/datasci/#data-sovereignty)
-
-## Deployments and Data Access
+## Deploy, Access Data and use Sovereign Frameworks
 
 This repo includes guides to how some of Patrick's
-repos deploy to and access data from the web.
+repos deploy to and access data from the web,
+and use a data sovereignty framework.
 The following prompts to Gemini 3.8 Flash and 4 Neon in Antigravity
 were used:
 
@@ -34,19 +32,19 @@ as a guide, explain concisely how this repo gets deployed.
 
 Websites are `https://atniclimate.github.io/[repo-name]/`;
 repositories are `https://github.com/atniclimate/[repo-name]/`;
-documentation lives in `deploy/[repo-name].md` and `access/[repo-name].md`.
+documentation lives in `deploy/[repo-name].md`, `access/[repo-name].md` and `sovereign/[repo-name].md`.
 One repo, `ocr-engine-next`, is not included in this table
 as it is a private repo. However, it is useful to examine
 how it keeps material private for sovereignty reasons.
 
-| Website | Deploy | Access |
-| --- | --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [atni-task-force.md](deploy/atni-task-force.md) | [atni-task-force.md](access/atni-task-force.md) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [climate-curriculum.md](deploy/climate-curriculum.md) | [climate-curriculum.md](access/climate-curriculum.md) |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [dynamic-drought-module.md](deploy/dynamic-drought-module.md) | [dynamic-drought-module.md](access/dynamic-drought-module.md) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [policy-sentinel.md](deploy/policy-sentinel.md) | [policy-sentinel.md](access/policy-sentinel.md) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [TERRA.md](deploy/TERRA.md) | [TERRA.md](access/TERRA.md) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [TieredSovereignDataFramework.md](deploy/TieredSovereignDataFramework.md) | [TieredSovereignDataFramework.md](access/TieredSovereignDataFramework.md) |
+| Website | Deploy | Access | Sovereign |
+| --- | --- | --- | --- |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [deploy](deploy/atni-task-force.md) | [access](access/atni-task-force.md) | [sovereign](sovereign/atni-task-force.md) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [deploy](deploy/climate-curriculum.md) | [access](access/climate-curriculum.md) | |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [deploy](deploy/dynamic-drought-module.md) | [access](access/dynamic-drought-module.md) | [sovereign](sovereign/dynamic-drought-module.md) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [deploy](deploy/policy-sentinel.md) | [access](access/policy-sentinel.md) | [sovereign](sovereign/policy-sentinel.md) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [deploy](deploy/TERRA.md) | [access](access/TERRA.md) | [sovereign](sovereign/TERRA.md) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [deploy](deploy/TieredSovereignDataFramework.md) | [access](access/TieredSovereignDataFramework.md) | |
 
 ## Tribal Environmental Resilience and Resource Analytics (TERRA) Components
 
