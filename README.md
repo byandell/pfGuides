@@ -18,28 +18,30 @@ Patrick's [Tiered Sovereign Data Framework](https://atniclimate.github.io/Tiered
 
 - [Data Sciences: Data Sovereignty](https://byandell.github.io/DocumentTools/datasci/#data-sovereignty)
 
-## Deployments
+## Deployments and Data Access
 
-At present this only includes guides to how certain
-repos are deployed to the web.
-The primary prompt to Gemini 3.8 Flash in Antigravity was:
+This repo includes guides to how some of Patrick's
+repos deploy to and access data from the web.
+The following prompts to Gemini 3.8 Flash and 4 Neon in Antigravity
+were used:
 
-*Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
-as a guide, explain concisely how this repo gets deployed to produce
+- *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+as a guide, explain concisely how this repo gets deployed to produce.
 `https://atniclimate.github.io/[repo-name]/`. Avoid duplication of content. Use mermaid for any flowchart.*
+- How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.
 
 Websites are `https://atniclimate.github.io/[repo-name]/`;
 repositories are `https://github.com/atniclimate/[repo-name]/`;
-documentation lives in `deploy/[repo-name].md`.
+documentation lives in `deploy/[repo-name].md` and `access/[repo-name].md`.
 
-| Website | Documentation |
-| --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [atni-task-force.md](deploy/atni-task-force.md) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [climate-curriculum.md](deploy/climate-curriculum.md) |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [dynamic-drought-module.md](deploy/dynamic-drought-module.md) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [policy-sentinel.md](deploy/policy-sentinel.md) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [TERRA.md](deploy/TERRA.md) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [TieredSovereignDataFramework.md](deploy/TieredSovereignDataFramework.md) |
+| Website | Deploy | Access |
+| --- | --- | --- |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [atni-task-force.md](deploy/atni-task-force.md) | [atni-task-force.md](access/atni-task-force.md) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [climate-curriculum.md](deploy/climate-curriculum.md) | [climate-curriculum.md](access/climate-curriculum.md) |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [dynamic-drought-module.md](deploy/dynamic-drought-module.md) | [dynamic-drought-module.md](access/dynamic-drought-module.md) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [policy-sentinel.md](deploy/policy-sentinel.md) | [policy-sentinel.md](access/policy-sentinel.md) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [TERRA.md](deploy/TERRA.md) | [TERRA.md](access/TERRA.md) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [TieredSovereignDataFramework.md](deploy/TieredSovereignDataFramework.md) | [TieredSovereignDataFramework.md](access/TieredSovereignDataFramework.md) |
 
 ## Tribal Environmental Resilience and Resource Analytics (TERRA) Components
 

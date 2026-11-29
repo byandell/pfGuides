@@ -68,16 +68,16 @@ flowchart TD
 ### Step-by-Step Breakdown
 
 1. **Local Build & Assembly**:
-   - Developers edit the master template in [template.html](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/source/template.html).
-   - Running [build.py](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/source/build.py) injects the map vector geometry from [columbia_svg.json](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/source/columbia_svg.json) into the template, compiling the single-file production output to [index.html](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/docs/index.html).
+   - Developers edit the master template in `template.html`.
+   - Running `build.py` injects the map vector geometry from `columbia_svg.json` into the template, compiling the single-file production output to `index.html`.
 
 2. **Deterministic Quality Gates**:
-   - Before committing, [check.py](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/tools/check.py) verifies strict constraints: no external CDNs or network calls, no missing local media, correct slide IDs, and ATNI editorial style rules.
-   - [probe.js](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/tools/probe.js) (via Playwright) checks responsiveness, tap target sizes, and accessibility standards across target viewports.
+   - Before committing, `check.py` verifies strict constraints: no external CDNs or network calls, no missing local media, correct slide IDs, and ATNI editorial style rules.
+   - `probe.js` (via Playwright) checks responsiveness, tap target sizes, and accessibility standards across target viewports.
 
 3. **Publishing via Native GitHub Pages (`main:/docs`)**:
    - Unlike projects that compile in the cloud using GitHub Actions, this repo uses GitHub Pages' native branch/folder deployment model pointing directly to `main:/docs`.
-   - The presence of [docs/.nojekyll](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/docs/.nojekyll) instructs GitHub Pages to bypass Jekyll processing and serve the files directly as static assets.
+   - The presence of `docs/.nojekyll` instructs GitHub Pages to bypass Jekyll processing and serve the files directly as static assets.
    - When changes are committed and merged into the `main` branch, GitHub Pages automatically deploys the contents of `docs/` to `https://atniclimate.github.io/climate-curriculum/`.
 
 4. **Client-Side Execution**:
@@ -90,7 +90,7 @@ flowchart TD
 
 | Architectural Layer | Dynamic Drought Module (in `serverless.html`) | Climate Curriculum (this repo) |
 | --- | --- | --- |
-| **Build Toolchain** | Node.js, TypeScript, Vite, `npm run build` | Python ([build.py](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/source/build.py)) |
-| **Output Directory** | Ephemeral `dist/` | Tracked [docs/](file:///Users/brianyandell/Documents/GitHub/climate-curriculum/docs/) directory |
+| **Build Toolchain** | Node.js, TypeScript, Vite, `npm run build` | Python (`build.py`) |
+| **Output Directory** | Ephemeral `dist/` | Tracked `docs/` directory |
 | **Deployment Mechanism** | GitHub Actions (`deploy.yml` with OIDC) | Native GitHub Pages (`main:/docs` with `.nojekyll`) |
 | **Data & Assets** | Bundled PMTiles & public REST APIs | Self-contained inline SVG, local fonts, and images |

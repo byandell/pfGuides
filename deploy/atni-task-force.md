@@ -16,9 +16,9 @@ Here is how the deployment pipeline and publishing process work:
 ### 1. The Core Publishing Architecture: `site/` Only
 
 - **Zero-Build at Deploy Time**: The site is completely static (vanilla HTML, CSS, JavaScript, JSON data, SVG maps, self-hosted fonts, and PDFs). No static site generator (like Jekyll, Hugo, or Next.js) builds the site on the GitHub Actions runner.
-- **Isolated Publication Root**: Only the contents of the [`site/`](file:///Users/brianyandell/Documents/GitHub/atni-task-force/site) directory are published. The repository root, build scripts, tests, planning notes, and documentation folders are never uploaded to the public web server.
-- **Jekyll Bypass ([`site/.nojekyll`](file:///Users/brianyandell/Documents/GitHub/atni-task-force/site/.nojekyll))**: GitHub Pages defaults to running Jekyll. A `.nojekyll` file inside `site/` instructs GitHub Pages to bypass Jekyll processing so that dotfiles, raw assets, and directory structures serve directly as-is.
-- **Relative Path Routing**: All asset links and URLs within [`site/`](file:///Users/brianyandell/Documents/GitHub/atni-task-force/site) use relative paths so pages resolve correctly under the GitHub Pages subpath (`/atni-task-force/`).
+- **Isolated Publication Root**: Only the contents of the `site/` directory are published. The repository root, build scripts, tests, planning notes, and documentation folders are never uploaded to the public web server.
+- **Jekyll Bypass (`site/.nojekyll`)**: GitHub Pages defaults to running Jekyll. A `.nojekyll` file inside `site/` instructs GitHub Pages to bypass Jekyll processing so that dotfiles, raw assets, and directory structures serve directly as-is.
+- **Relative Path Routing**: All asset links and URLs within `site/` use relative paths so pages resolve correctly under the GitHub Pages subpath (`/atni-task-force/`).
 
 ---
 
@@ -63,14 +63,14 @@ Because GitHub Actions does not compile the site, content updates are built loca
 
 ### 4. Sovereign Data Governance & Security Gates
 
-The repository is governed by the ATNI Tiered Sovereign Data Framework ([`DATA-TIERS.md`](file:///Users/brianyandell/Documents/GitHub/atni-task-force/DATA-TIERS.md)):
+The repository is governed by the ATNI Tiered Sovereign Data Framework (`DATA-TIERS.md`):
 
 - **Tier 0 (T0 - Public)**: Only T0 data and text are permitted in `site/`.
 - **Tier 1 (T1 - Community Network)**: Work-in-progress, notes, and community information stay in `planning-T1/`, `work/`, and `files-unsorted/`. These folders are local and gitignored; they are never tracked in Git or published.
 - **Pre-Push Boundary Enforcement**:
-  - [`scripts/validate_public.py`](file:///Users/brianyandell/Documents/GitHub/atni-task-force/scripts/validate_public.py): Enforces that no private paths, email addresses, external CDNs/trackers, Google Drive links, em dashes, unverified claims, or invalid schemas exist in `site/`.
+  - `scripts/validate_public.py`: Enforces that no private paths, email addresses, external CDNs/trackers, Google Drive links, em dashes, unverified claims, or invalid schemas exist in `site/`.
   - `scripts/check_t1_leak.py`: Scans `site/` against local T1 documents to detect and block any verbatim text leakage.
-  - `tests/`: Automated unit tests via `pytest` run in CI via [`.github/workflows/check.yml`](file:///Users/brianyandell/Documents/GitHub/atni-task-force/.github/workflows/check.yml) on branches and PRs (with read-only permissions and no deploy capability).
+  - `tests/`: Automated unit tests via `pytest` run in CI via `.github/workflows/check.yml` on branches and PRs (with read-only permissions and no deploy capability).
 
 ---
 

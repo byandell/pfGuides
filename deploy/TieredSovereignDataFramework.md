@@ -35,7 +35,7 @@ The deployment model for [TieredSovereignDataFramework](https://github.com/atnic
 As outlined in the DocumentTools serverless framework:
 
 - **No Backend Server**: Unlike R Shiny or Python Streamlit applications that require 24/7 server processes, there is no server-side application layer.
-- **Client-Side Execution**: All interactivity—the tab routing, interactive basin visualization, tier detail explorer, and classification decision tool—runs directly in the visitor's browser via vanilla JavaScript ([docs/app.js](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/app.js)) and CSS ([docs/styles.css](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/styles.css)).
+- **Client-Side Execution**: All interactivity—the tab routing, interactive basin visualization, tier detail explorer, and classification decision tool—runs directly in the visitor's browser via vanilla JavaScript (`docs/app.js`) and CSS (`docs/styles.css`).
 - **CDN Static Hosting**: GitHub Pages acts purely as a high-speed Content Delivery Network (CDN) serving static assets.
 
 ---
@@ -44,9 +44,9 @@ As outlined in the DocumentTools serverless framework:
 
 While the reference guide describes a multi-stage pipeline (`npm ci` → `vite build` → `.github/workflows/deploy.yml` → `actions/deploy-pages`), this repository achieves the same serverless interactive result with a minimal, zero-dependency setup:
 
-1. **Direct Static Authoring**: The production-ready files reside directly in the [docs/](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/) directory ([index.html](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/index.html), [styles.css](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/styles.css), [app.js](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/app.js)). No compilation, bundling, or transpilation is required.
+1. **Direct Static Authoring**: The production-ready files reside directly in the `docs/` directory (`index.html`, `styles.css`, `app.js`). No compilation, bundling, or transpilation is required.
 2. **Branch & Folder Source**: GitHub Pages is configured to publish directly from the `main` branch pointing to the `/docs` folder.
-3. **Immediate Deployment**: Pushing commits to `main` updates the files in [docs/](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/). GitHub automatically deploys these changes to the live site at [https://atniclimate.github.io/TieredSovereignDataFramework/](https://atniclimate.github.io/TieredSovereignDataFramework/).
+3. **Immediate Deployment**: Pushing commits to `main` updates the files in `docs/`. GitHub automatically deploys these changes to the live site at [https://atniclimate.github.io/TieredSovereignDataFramework/](https://atniclimate.github.io/TieredSovereignDataFramework/).
 
 ---
 
@@ -81,7 +81,7 @@ flowchart LR
 
 | Dimension | Reference Guide Pattern (`dynamic-drought-module`) | This Repository (`TieredSovereignDataFramework`) |
 | :--- | :--- | :--- |
-| **Source Directory** | `src/` (TypeScript, modular SCSS, packages) | [docs/](file:///Users/brianyandell/Documents/GitHub/TieredSovereignDataFramework/docs/) (Vanilla HTML5, CSS3, ES6 JavaScript) |
+| **Source Directory** | `src/` (TypeScript, modular SCSS, packages) | `docs/` (Vanilla HTML5, CSS3, ES6 JavaScript) |
 | **Build Tooling** | Node.js, `npm`, Vite bundler, `tsc` | None (zero build step or compilation) |
 | **CI/CD Orchestration** | `.github/workflows/deploy.yml` (`actions/deploy-pages`) | GitHub Pages native `main` branch `/docs` publishing |
 | **Dependencies** | Heavy (`package.json`, `package-lock.json`, `node_modules`) | Zero external runtime or build dependencies |
