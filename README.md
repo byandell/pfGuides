@@ -14,6 +14,10 @@ based on discussion with and repos of Patrick Freeland.
 - [Build and Launch a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
 - [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
 
+Patrick's [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/) is also cited in
+
+- [Data Sciences: Data Sovereignty](https://byandell.github.io/DocumentTools/datasci/#data-sovereignty)
+
 ## Deployments
 
 At present this only includes guides to how certain
