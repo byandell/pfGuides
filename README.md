@@ -3,7 +3,7 @@
 Guides associated with
 [Patrick Freeland](https://www.linkedin.com/in/patrickfreeland/)
 projects with <https://github.com/atniclimate/>.
-This is a collaboration between Patrick [Brian Yandell](https://byandell.github.io/).
+This is a collaboration between Patrick and [Brian](https://byandell.github.io/).
 
 ## DocumentTools Pages
 
