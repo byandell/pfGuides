@@ -1,0 +1,13 @@
+# OCR Engine Next
+
+Guides for **`ocr-engine-next`**—a private, local-first, strictly offline Rust OCR engine designed so Tribal-government documents never leave the local machine. There is no public website or GitHub Pages deployment.
+
+## Guides
+
+- [Deploy](deploy.md) — Local workstation build/setup and read-only CI verification (no web publishing).
+- [Data Access](access.md) — Zero runtime network access, compile-time crate bans, and no-egress tests.
+- [Data Sovereignty](sovereign.md) — Offline custody, synthetic-only repository fixtures, and sovereignty guards.
+
+---
+
+[Back to pfGuides](../README.md)

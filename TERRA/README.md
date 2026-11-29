@@ -1,0 +1,16 @@
+# TERRA
+
+Guides for **Tribal Environmental Resilience and Resource Analytics (TERRA)** (`TERRA`)—a zero-build, isolated-root (`site/`) GitHub Pages umbrella site summarizing the status of nine projects, with embedded static data and pre-baked 3D geospatial tiles.
+
+- Website: <https://atniclimate.github.io/TERRA/>
+- Repository: <https://github.com/atniclimate/TERRA>
+
+## Guides
+
+- [Deploy](deploy.md) — Isolated `site/` GitHub Actions Pages deployment with `.nojekyll`.
+- [Data Access](access.md) — Embedded static JSON, pre-baked GeoBase 3D tiles, and opt-in external embeds.
+- [Data Sovereignty](sovereign.md) — Static origin isolation and sovereignty boundaries across TERRA components.
+
+---
+
+[Back to pfGuides](../README.md)

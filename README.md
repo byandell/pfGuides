@@ -28,23 +28,23 @@ were used:
 as a guide, explain concisely how this repo gets deployed.
 `https://atniclimate.github.io/[repo-name]/`. Avoid duplication of content. Use mermaid for any flowchart.*
 - How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.
-- Check if `../pfGuides/deploy/[repo-name].md` needs updates based on recent changes to this repo.
+- Check if `../pfGuides/[repo-name]/deploy.md` needs updates based on recent changes to this repo.
 
 Websites are `https://atniclimate.github.io/[repo-name]/`;
 repositories are `https://github.com/atniclimate/[repo-name]/`;
-documentation lives in `deploy/[repo-name].md`, `access/[repo-name].md` and `sovereign/[repo-name].md`.
-One repo, `ocr-engine-next`, is not included in this table
+documentation lives in `[repo-name]/README.md`, `[repo-name]/deploy.md`, `[repo-name]/access.md`, and `[repo-name]/sovereign.md`.
+One repo, [ocr-engine-next](ocr-engine-next/README.md) ([deploy](ocr-engine-next/deploy.md), [access](ocr-engine-next/access.md), [sovereign](ocr-engine-next/sovereign.md)), is not included in this table
 as it is a private repo. However, it is useful to examine
 how it keeps material private for sovereignty reasons.
 
-| Website | Deploy | Access | Sovereign |
-| --- | --- | --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [deploy](deploy/atni-task-force.md) | [access](access/atni-task-force.md) | [sovereign](sovereign/atni-task-force.md) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [deploy](deploy/climate-curriculum.md) | [access](access/climate-curriculum.md) | |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [deploy](deploy/dynamic-drought-module.md) | [access](access/dynamic-drought-module.md) | [sovereign](sovereign/dynamic-drought-module.md) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [deploy](deploy/policy-sentinel.md) | [access](access/policy-sentinel.md) | [sovereign](sovereign/policy-sentinel.md) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [deploy](deploy/TERRA.md) | [access](access/TERRA.md) | [sovereign](sovereign/TERRA.md) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [deploy](deploy/TieredSovereignDataFramework.md) | [access](access/TieredSovereignDataFramework.md) | |
+| Website | Guide | Deploy | Access | Sovereign |
+| --- | --- | --- | --- | --- |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [README](atni-task-force/README.md) | [deploy](atni-task-force/deploy.md) | [access](atni-task-force/access.md) | [sovereign](atni-task-force/sovereign.md) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [README](climate-curriculum/README.md) | [deploy](climate-curriculum/deploy.md) | [access](climate-curriculum/access.md) | |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [README](dynamic-drought-module/README.md) | [deploy](dynamic-drought-module/deploy.md) | [access](dynamic-drought-module/access.md) | [sovereign](dynamic-drought-module/sovereign.md) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [README](policy-sentinel/README.md) | [deploy](policy-sentinel/deploy.md) | [access](policy-sentinel/access.md) | [sovereign](policy-sentinel/sovereign.md) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [README](TERRA/README.md) | [deploy](TERRA/deploy.md) | [access](TERRA/access.md) | [sovereign](TERRA/sovereign.md) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [README](TieredSovereignDataFramework/README.md) | [deploy](TieredSovereignDataFramework/deploy.md) | [access](TieredSovereignDataFramework/access.md) | |
 
 ## Tribal Environmental Resilience and Resource Analytics (TERRA) Components
 

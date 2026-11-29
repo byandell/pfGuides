@@ -1,0 +1,16 @@
+# Dynamic Drought Module
+
+Guides for the **Dynamic Drought Module (DDM)** (`dynamic-drought-module`)—a serverless TypeScript/Vite and MapLibre GL JS web mapping application hosted on GitHub Pages with narrow Cloudflare Workers for CORS and large terrain archives.
+
+- Website: <https://atniclimate.github.io/dynamic-drought-module/>
+- Repository: <https://github.com/atniclimate/dynamic-drought-module>
+
+## Guides
+
+- [Deploy](deploy.md) — GitHub Actions CI/CD pipeline (`deploy.yml`) and post-deploy verification (`verify-live.yml`).
+- [Data Access](access.md) — Direct browser-to-agency APIs, HTTP `Range`-streamed PMTiles, Cloudflare Workers, and scheduled snapshots.
+- [Data Sovereignty](sovereign.md) — Live authority reads and data stewardship boundaries.
+
+---
+
+[Back to pfGuides](../README.md)
