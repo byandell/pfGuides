@@ -26,7 +26,7 @@ The following prompts to Gemini 3.8 Flash and 4 Neon in Antigravity
 were used:
 
 - *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
-as a guide, explain concisely how this repo gets deployed to produce.
+as a guide, explain concisely how this repo gets deployed.
 `https://atniclimate.github.io/[repo-name]/`. Avoid duplication of content. Use mermaid for any flowchart.*
 - How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.
 - Check if `../pfGuides/deploy/[repo-name].md` needs updates based on recent changes to this repo.
