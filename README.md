@@ -3,26 +3,28 @@
 Guides associated with
 [Patrick Freeland](https://www.linkedin.com/in/patrickfreeland/)
 projects with <https://github.com/atniclimate/>.
-This is a collaboration between Patrick and [Brian](https://byandell.github.io/).
+This is a collaboration between Patrick and
+[Brian Yandell](https://byandell.github.io/).
 
 ## DocumentTools Pages
 
-The following pages were developed in
+The following pages were developed by Brian in
 [DocumentTools](https://github.com/byandell/DocumentTools)
-based on discussion with and repos of Patrick Freeland.
+based on discussion with and repos of Patrick.
 
 - [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+  - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
 - [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
 - [Access Data](https://byandell.github.io/DocumentTools/datasci/access.html)
 - [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign.html)
 
-## Deploy, Access Data and use Sovereign Frameworks
+## Deploy Tools, Access Data and use Sovereign Frameworks
 
 This repo includes guides to how some of Patrick's
-repos deploy to and access data from the web,
-and use a data sovereignty framework.
+repos deploy tools to, and access data from, the web,
+while using a data sovereignty framework.
 The following prompts to Gemini 3.8 Flash and 4 Neon in Antigravity
-were used:
+were used to develop these guides:
 
 - *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
 as a guide, explain concisely how this repo gets deployed.
