@@ -24,7 +24,7 @@ At present this only includes guides to how certain
 repos are deployed to the web.
 The primary prompt to Gemini 3.8 Flash in Antigravity was:
 
-*Using [Document Tools: Build and Launch a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+*Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
 as a guide, explain concisely how this repo gets deployed to produce
 `https://atniclimate.github.io/[repo-name]/`. Avoid duplication of content. Use mermaid for any flowchart.*
 
