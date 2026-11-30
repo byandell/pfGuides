@@ -28,14 +28,15 @@ were used to develop these guides:
 
 - *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
 as a guide, explain concisely how this repo gets deployed.
-`https://atniclimate.github.io/[repo-name]/`. Avoid duplication of content. Use mermaid for any flowchart.*
-- How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.
-- Check if `../pfGuides/[repo-name]/deploy.md` needs updates based on recent changes to this repo.
+`https://atniclimate.github.io/[tool]/`. Avoid duplication of content. Use mermaid for any flowchart.*
+- *How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.*
+- *Document in a concise way how this `[tool]` approaches data sovereignty and uses the Tiered Data Sovereignty Framework.*
+- *Check if `../pfGuides/[tool]/deploy.md` needs updates based on recent changes to this repo.*
 
-Websites are `https://atniclimate.github.io/[repo-name]/`;
-repositories are `https://github.com/atniclimate/[repo-name]/`;
-documentation lives in `[repo-name]/README.md`, `[repo-name]/deploy.md`, `[repo-name]/access.md`, and `[repo-name]/sovereign.md`.
-One repo, [ocr-engine-next](ocr-engine-next/README.md) ([deploy](ocr-engine-next/deploy.md), [access](ocr-engine-next/access.md), [sovereign](ocr-engine-next/sovereign.md)), is not included in this table
+Websites are `https://atniclimate.github.io/[tool]/`;
+repositories are `https://github.com/atniclimate/[tool]/`;
+documentation lives in `[tool]/README.md` and in the `[tool]/[topic].md` files.
+One repo, `ocr-engine-next`, is not included in this table
 as it is a private repo. However, it is useful to examine
 how it keeps material private for sovereignty reasons.
 
