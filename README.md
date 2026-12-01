@@ -69,7 +69,7 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 
 ## Document Tools Pages
 
-The following pages were developed by Brian in
+The following pages were developed by Brian in the
 [Document Tools](https://github.com/byandell/DocumentTools) resource
 based on discussion with and repos of Patrick along with the guides herein.
 
