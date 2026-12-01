@@ -6,23 +6,34 @@ projects with <https://github.com/atniclimate/>.
 This is a collaboration between Patrick and
 [Brian Yandell](https://byandell.github.io/).
 
-## DocumentTools Pages
+- [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
+- [Tribal Environmental Resilience and Resource Analytics (TERRA) Components](#tribal-environmental-resilience-and-resource-analytics-terra-components)
+- [Document Tools Pages](#document-tools-pages)
 
-The following pages were developed by Brian in
-[DocumentTools](https://github.com/byandell/DocumentTools)
-based on discussion with and repos of Patrick.
-
-- [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
-  - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
-- [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
-- [Access Data](https://byandell.github.io/DocumentTools/datasci/access.html)
-- [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign.html)
-
-## Deploy Tools, Access Data and use Sovereign Frameworks
+## Guides to Public Tools and Frameworks
 
 This repo includes guides to how some of Patrick's
 repos deploy tools to, and access data from, the web,
 while using a data sovereignty framework.
+
+| Website | Guides |
+| --- | --- |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guides](dynamic-drought-module) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework) |
+
+Websites are `https://atniclimate.github.io/[tool]/`;
+repositories are `https://github.com/atniclimate/[tool]/`;
+guides live in folders of this repo as `[tool]/README.md` and `[tool]/[topic].md` files.
+One tool,
+[ocr-engine-next](ocr-engine-next),
+is not included in the above table as it is a private repo.
+However, it is useful to examine
+how it keeps material private for sovereignty reasons.
+
 The following prompts to Gemini 3.8 Flash and 4 Neon in Antigravity
 were used to develop these guides:
 
@@ -33,21 +44,8 @@ as a guide, explain concisely how this repo gets deployed.
 - *Document in a concise way how this `[tool]` approaches data sovereignty and uses the Tiered Data Sovereignty Framework.*
 - *Check if `../pfGuides/[tool]/deploy.md` needs updates based on recent changes to this repo.*
 
-Websites are `https://atniclimate.github.io/[tool]/`;
-repositories are `https://github.com/atniclimate/[tool]/`;
-documentation lives in `[tool]/README.md` and in the `[tool]/[topic].md` files.
-One repo, `ocr-engine-next`, is not included in this table
-as it is a private repo. However, it is useful to examine
-how it keeps material private for sovereignty reasons.
-
-| Website | Guides |
-| --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guides](dynamic-drought-module) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework) |
+The first prompt was actually boot-strapped from an initial prompt for the
+`dynamic-drought-module`.
 
 ## Tribal Environmental Resilience and Resource Analytics (TERRA) Components
 
@@ -68,3 +66,15 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 - [Plan Assessor](https://atniclimate.github.io/TERRA/#/apps/plan)
 - [ATNI ResIST](https://atniclimate.github.io/TERRA/#/apps/resist)
 - [Community Navigator](https://atniclimate.github.io/TERRA/#/apps/navigator) ([source](https://github.com/atniclimate/community-connector))
+
+## Document Tools Pages
+
+The following pages were developed by Brian in
+[Document Tools](https://github.com/byandell/DocumentTools) resource
+based on discussion with and repos of Patrick.
+
+- [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+  - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
+- [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
+- [Access Data](https://byandell.github.io/DocumentTools/datasci/access.html)
+- [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign.html)
