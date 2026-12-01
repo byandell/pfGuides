@@ -41,7 +41,7 @@ were used to develop these guides:
 as a guide, explain concisely how this repo gets deployed.
 `https://atniclimate.github.io/[tool]/`. Avoid duplication of content. Use mermaid for any flowchart.*
 - *How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.*
-- *Document in a concise way how this `[tool]` approaches data sovereignty and uses the Tiered Data Sovereignty Framework.*
+- *Document in a concise way how this `[tool]` approaches data sovereignty and uses the [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/).*
 - *Check if `../pfGuides/[tool]/deploy.md` needs updates based on recent changes to this repo.*
 
 The first prompt was actually boot-strapped from an initial prompt for the
