@@ -40,14 +40,14 @@ One repo, `ocr-engine-next`, is not included in this table
 as it is a private repo. However, it is useful to examine
 how it keeps material private for sovereignty reasons.
 
-| Website | Guide |
+| Website | Guides |
 | --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guide](atni-task-force) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guide](climate-curriculum) |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guide](dynamic-drought-module) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guide](policy-sentinel) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [guide](TERRA) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guide](TieredSovereignDataFramework) |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guides](dynamic-drought-module) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework) |
 
 ## Tribal Environmental Resilience and Resource Analytics (TERRA) Components
 
