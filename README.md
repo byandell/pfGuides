@@ -18,12 +18,12 @@ while using a data sovereignty framework.
 
 | Website | Guides |
 | --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
 | [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guides](dynamic-drought-module) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
 | [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
 
 Websites are `https://atniclimate.github.io/[tool]/`;
 repositories are `https://github.com/atniclimate/[tool]/`;
