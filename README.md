@@ -71,7 +71,7 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 
 The following pages were developed by Brian in
 [Document Tools](https://github.com/byandell/DocumentTools) resource
-based on discussion with and repos of Patrick.
+based on discussion with and repos of Patrick along with the guides herein.
 
 - [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
   - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
