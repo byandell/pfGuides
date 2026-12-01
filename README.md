@@ -40,14 +40,14 @@ One repo, `ocr-engine-next`, is not included in this table
 as it is a private repo. However, it is useful to examine
 how it keeps material private for sovereignty reasons.
 
-| Website | Guide | Deploy | Access | Sovereign |
-| --- | --- | --- | --- | --- |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [README](atni-task-force/README.md) | [deploy](atni-task-force/deploy.md) | [access](atni-task-force/access.md) | [sovereign](atni-task-force/sovereign.md) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [README](climate-curriculum/README.md) | [deploy](climate-curriculum/deploy.md) | [access](climate-curriculum/access.md) | |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [README](dynamic-drought-module/README.md) | [deploy](dynamic-drought-module/deploy.md) | [access](dynamic-drought-module/access.md) | [sovereign](dynamic-drought-module/sovereign.md) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [README](policy-sentinel/README.md) | [deploy](policy-sentinel/deploy.md) | [access](policy-sentinel/access.md) | [sovereign](policy-sentinel/sovereign.md) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [README](TERRA/README.md) | [deploy](TERRA/deploy.md) | [access](TERRA/access.md) | [sovereign](TERRA/sovereign.md) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [README](TieredSovereignDataFramework/README.md) | [deploy](TieredSovereignDataFramework/deploy.md) | [access](TieredSovereignDataFramework/access.md) | |
+| Website | Guide |
+| --- | --- |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guide](atni-task-force) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guide](climate-curriculum) |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guide](dynamic-drought-module) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guide](policy-sentinel) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [guide](TERRA) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guide](TieredSovereignDataFramework) |
 
 ## Tribal Environmental Resilience and Resource Analytics (TERRA) Components
 
