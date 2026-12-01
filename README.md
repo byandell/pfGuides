@@ -22,7 +22,9 @@ while using a data sovereignty framework.
 | [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework) |
 | [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
 | [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
+| [ResIST](https://atniclimate.github.io/ResIST/) | [guides](ResIST) |
 | [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
+| [climate-action-taskforce](https://atniclimate.github.io/climate-action-taskforce/) | [guides](climate-action-taskforce) |
 | [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
 
 Websites are `https://atniclimate.github.io/[tool]/`;

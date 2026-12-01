@@ -1,0 +1,16 @@
+# ResIST
+
+Guides for **ResIST** (`ResIST`)—a public ATNI resolution archive with in-browser SQLite-WASM (FTS5) search, research collection, and DOCX drafting, built offline via local Python export to a `gh-pages` branch with an opt-in Policy Sentinel Cloudflare Worker citation lookup.
+
+- Website: <https://atniclimate.github.io/ResIST/>
+- Repository: <https://github.com/atniclimate/ResIST>
+
+## Guides
+
+- [Deploy](deploy.md) — Offline local Python export (`scripts/build_pages.py`) to `gh-pages` and in-browser SQLite-WASM delivery.
+- [Data Access](access.md) — Zero-egress page load from same-origin static files, opt-in Policy Sentinel Worker lookups, and outbound PDF links.
+- [Data Sovereignty](sovereign.md) — Fail-closed TSDF (`T0`–`T3`) manifest derivation, monotonic tier propagation, and T0-only release gates.
+
+---
+
+[Back to pfGuides](../README.md)
