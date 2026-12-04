@@ -6,6 +6,15 @@ projects with <https://github.com/atniclimate/>.
 This is a collaboration between Patrick and
 [Brian Yandell](https://byandell.github.io/).
 
+Patrick has influenced my thinking and writing of late.
+We are collaborating on the development of this set of guides that build on his work.
+These contain abstractions of his methods to
+[deploy tools without servers via GitHub](https://byandell.github.io/DocumentTools/github/serverless.html),
+[incorporate data sovereignty in a fundamental way into those tools](https://byandell.github.io/DocumentTools/datasci/sovereign.html),
+[access data seamlessly](https://byandell.github.io/DocumentTools/datasci/access.html)
+and
+[harness LLMs](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis).
+
 - [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
 - [Tribal Environmental Resilience and Resource Analytics (TERRA) Components](#tribal-environmental-resilience-and-resource-analytics-terra-components)
 - [Document Tools Pages](#document-tools-pages)
