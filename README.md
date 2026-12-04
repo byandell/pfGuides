@@ -17,6 +17,7 @@ and
 
 - [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
 - [Tribal Environmental Resilience and Resource Analytics (TERRA) Components](#tribal-environmental-resilience-and-resource-analytics-terra-components)
+- [Videos](#videos)
 - [Document Tools Pages](#document-tools-pages)
 
 ## Guides to Public Tools and Frameworks
@@ -79,6 +80,10 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 7. [Plan Assessor](https://atniclimate.github.io/TERRA/#/apps/plan)
 8. [ResIST](https://atniclimate.github.io/ResIST/) ([source](https://github.com/atniclimate/ResIST))
 9. [Community Navigator](https://atniclimate.github.io/TERRA/#/apps/navigator) ([source](https://github.com/atniclimate/community-connector))
+
+## Videos
+
+- [Patrick Freeland Videos](video/README.md) — Timestamped outlines and reference tables for the 3-part AIHEC *Advanced Manufacturing in Tribal Nations* webinar series.
 
 ## Document Tools Pages
 
