@@ -1,9 +1,14 @@
+---
+title: AIHEC Series Notes
+parent: Videos
+nav_order: 4
+---
+
 # AIHEC Series Notes
 
 - [Extraction Results](#extraction-results)
 - [Prompts & Decisions Recorded](#prompts--decisions-recorded)
 - [Series-Specific Caveats & Attribution](#series-specific-caveats--attribution)
-- [Supporting Files](#supporting-files)
 
 ## Extraction Results
 
@@ -20,7 +25,7 @@
 2. **Plan review & naming decisions**:
    - Save extracted transcripts under `video/transcripts/`, add a link to `video/` in the root [README.md](../README.md), and include speaker tables, Q&A breakdowns, mentioned organizations/programs, acronyms glossaries, notable quotes, and `pfGuides` connections.
    - Name the outline files `advanced_manufacture1.md`, `advanced_manufacture2.md`, and `advanced_manufacture3.md`.
-   - Separate the generic, portable workflow into [video.md](video.md) while keeping AIHEC-specific context here.
+   - Separate the generic, portable workflow into [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html) while keeping AIHEC-specific context here.
 3. **WebVTT & copyright follow-up**:
    > How does one use `*.vtt` files? Since these are extracted from AIHEC video channel, are there any copyright or other constraints?
    - Decision: Keep `video/transcripts/*.vtt` and `video/transcripts/*.txt` locally for audit/re-processing and exclude them from Git via [`.gitignore`](../.gitignore).

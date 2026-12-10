@@ -1,3 +1,9 @@
+---
+title: "Part I: Definitions & Talent Foundation"
+parent: Videos
+nav_order: 1
+---
+
 # Advanced Manufacturing in Tribal Nations — Part I
 
 - **Video**: [Advanced Manufacturing In Tribal Nations Part I](https://www.youtube.com/watch?v=EJWq1da3HYc)

@@ -1,3 +1,10 @@
+---
+title: Tiered Sovereign Data Framework
+parent: Tool Guides
+nav_order: 5
+has_children: true
+---
+
 # Tiered Sovereign Data Framework
 
 Guides for the **Tiered Sovereign Data Framework (TSDF)** (`TieredSovereignDataFramework`)—a zero-build static interactive site served directly from `main:/docs` on GitHub Pages.

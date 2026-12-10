@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: TERRA
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 ## Prompt
 
 Explain how this repo is deployed as `https://atniclimate.github.io/TERRA/`. It may be that some components are not included in this repo.

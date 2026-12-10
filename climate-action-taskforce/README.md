@@ -1,3 +1,10 @@
+---
+title: Climate Action Taskforce
+parent: Tool Guides
+nav_order: 7
+has_children: true
+---
+
 # Climate Action Task Force
 
 Guides for the **Climate Action Task Force** (`climate-action-taskforce`)—a buildless static web presentation deployed from an isolated `site/` root on GitHub Pages, with offline Python data/report generation and same-origin frozen JSON datasets.

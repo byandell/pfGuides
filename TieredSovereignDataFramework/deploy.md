@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: Tiered Sovereign Data Framework
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # Tiered Sovereign Data Framework
 
 ## Prompt

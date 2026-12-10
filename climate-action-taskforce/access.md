@@ -1,3 +1,10 @@
+---
+title: Data Access
+parent: Climate Action Taskforce
+grand_parent: Tool Guides
+nav_order: 2
+---
+
 # Access
 
 ## Prompt
@@ -39,13 +46,13 @@ flowchart LR
 
 1. **Runtime: Same-Origin Frozen JSON Only (No External Data APIs)**
    - Every `fetch()` in `site/` targets relative URLs inside `site/data/` on GitHub Pages:
-     - [site/chapters/shared.js](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/site/chapters/shared.js#L7) loads and caches core datasets (`risk.json`, `funding.json`, `plans.json`, `context.json`, `sources.json`, `opportunities.json`, `plan-update.json`, `qr-targets.json`).
-     - [site/data/catalog.js](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/site/data/catalog.js) and [site/explorer.js](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/site/explorer.js) lazy-load `data/explorer/catalog.json` and individual data shards only when an explorer panel enters the viewport (`IntersectionObserver`), enforcing a strict path allowlist, a 15-second timeout, exact byte length, and **runtime `crypto.subtle.digest('SHA-256')` verification** (the same integrity pattern used by `policy-sentinel`'s static shards in the guide).
+     - [site/chapters/shared.js](https://github.com/atniclimate/climate-action-taskforce/blob/main/site/chapters/shared.js#L7) loads and caches core datasets (`risk.json`, `funding.json`, `plans.json`, `context.json`, `sources.json`, `opportunities.json`, `plan-update.json`, `qr-targets.json`).
+     - [site/data/catalog.js](https://github.com/atniclimate/climate-action-taskforce/blob/main/site/data/catalog.js) and [site/explorer.js](https://github.com/atniclimate/climate-action-taskforce/blob/main/site/explorer.js) lazy-load `data/explorer/catalog.json` and individual data shards only when an explorer panel enters the viewport (`IntersectionObserver`), enforcing a strict path allowlist, a 15-second timeout, exact byte length, and **runtime `crypto.subtle.digest('SHA-256')` verification** (the same integrity pattern used by `policy-sentinel`'s static shards in the guide).
    - **No API keys or edge proxy needed:** Because no authenticated or CORS-restricted external APIs are queried at runtime, no Cloudflare Worker or backend is required.
-   - **Minimal external runtime requests:** Only Google Fonts stylesheets in [site/index.html](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/site/index.html#L9-L11) hit external hosts automatically (with self-hosted `.ttf` fallbacks in `site/assets/fonts/`). All citations, tool URLs (`policy-sentinel`, `dynamic-drought-module`, `TieredSovereignDataFramework`), and QR codes are strictly user-initiated outbound links.
+   - **Minimal external runtime requests:** Only Google Fonts stylesheets in [site/index.html](https://github.com/atniclimate/climate-action-taskforce/blob/main/site/index.html#L9-L11) hit external hosts automatically (with self-hosted `.ttf` fallbacks in `site/assets/fonts/`). All citations, tool URLs (`policy-sentinel`, `dynamic-drought-module`, `TieredSovereignDataFramework`), and QR codes are strictly user-initiated outbound links.
 
 2. **Authoring Time: Bounded Offline Web Access**
    - External web sources are fetched **once locally**, never by visitors or GitHub Actions:
-     - [scripts/fetch_context.py](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/scripts/fetch_context.py) pulls three explicit public sources (`govinfo.gov` 2026 Federal Register Tribal roster, `data.giss.nasa.gov` GISTEMP CSV, `ipcc.ch` AR6 SPM PDF) into git-ignored `work/context/` with SHA-256 receipts.
-     - Risk, cost, and funding datasets are extracted from pinned local scanner caches (`scripts/prepare_risk_data.py`), and public Tribal plan links come from a completed offline metadata sweep merged into `site/data/plans.json` by [scripts/merge_plan_discovery.py](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/scripts/merge_plan_discovery.py).
-   - [scripts/validate_public.py](file:///Users/brianyandell/Documents/GitHub/pf/climate-action-taskforce/scripts/validate_public.py) then verifies that only sanitized public JSON and reports enter `site/` before pushing.
+     - [scripts/fetch_context.py](https://github.com/atniclimate/climate-action-taskforce/blob/main/scripts/fetch_context.py) pulls three explicit public sources (`govinfo.gov` 2026 Federal Register Tribal roster, `data.giss.nasa.gov` GISTEMP CSV, `ipcc.ch` AR6 SPM PDF) into git-ignored `work/context/` with SHA-256 receipts.
+     - Risk, cost, and funding datasets are extracted from pinned local scanner caches (`scripts/prepare_risk_data.py`), and public Tribal plan links come from a completed offline metadata sweep merged into `site/data/plans.json` by [scripts/merge_plan_discovery.py](https://github.com/atniclimate/climate-action-taskforce/blob/main/scripts/merge_plan_discovery.py).
+   - [scripts/validate_public.py](https://github.com/atniclimate/climate-action-taskforce/blob/main/scripts/validate_public.py) then verifies that only sanitized public JSON and reports enter `site/` before pushing.

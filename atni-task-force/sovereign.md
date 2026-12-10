@@ -1,3 +1,10 @@
+---
+title: Data Sovereignty
+parent: ATNI Task Force
+grand_parent: Tool Guides
+nav_order: 3
+---
+
 # Data Sovereignty and the Tiered Sovereign Data Framework
 
 This repository implements Indigenous Data Sovereignty using the [Tiered Sovereign Data Framework (TSDF)](https://github.com/atniclimate/TieredSovereignDataFramework), endorsed by the Affiliated Tribes of Northwest Indians (ATNI) in Resolution #2026-034 ([adopted PDF](site/library/resolutions/atni-res-2026-034-tiered-sovereign-data-framework.pdf)). Its core operational rule is simple: **hold only T0 and T1, publish only T0, and enforce the boundary in both governance and code.**

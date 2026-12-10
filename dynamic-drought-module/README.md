@@ -1,3 +1,10 @@
+---
+title: Dynamic Drought Module
+parent: Tool Guides
+nav_order: 2
+has_children: true
+---
+
 # Dynamic Drought Module
 
 Guides for the **Dynamic Drought Module (DDM)** (`dynamic-drought-module`)—a serverless TypeScript/Vite and MapLibre GL JS web mapping application hosted on GitHub Pages with narrow Cloudflare Workers for CORS and large terrain archives.

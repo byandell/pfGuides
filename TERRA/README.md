@@ -1,3 +1,10 @@
+---
+title: TERRA
+parent: Tool Guides
+nav_order: 1
+has_children: true
+---
+
 # TERRA
 
 Guides for **Tribal Environmental Resilience and Resource Analytics (TERRA)** (`TERRA`)—a zero-build, isolated-root (`site/`) GitHub Pages umbrella site summarizing the status of nine projects, with embedded static data and pre-baked 3D geospatial tiles.

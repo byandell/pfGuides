@@ -1,3 +1,10 @@
+---
+title: ResIST
+parent: Tool Guides
+nav_order: 4
+has_children: true
+---
+
 # ResIST
 
 Guides for **ResIST** (`ResIST`)—a public ATNI resolution archive with in-browser SQLite-WASM (FTS5) search, research collection, and DOCX drafting, built offline via local Python export to a `gh-pages` branch with an opt-in Policy Sentinel Cloudflare Worker citation lookup.

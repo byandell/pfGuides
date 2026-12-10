@@ -1,3 +1,10 @@
+---
+title: Data Access
+parent: Dynamic Drought Module
+grand_parent: Tool Guides
+nav_order: 2
+---
+
 # Data Access
 
 ## Prompt

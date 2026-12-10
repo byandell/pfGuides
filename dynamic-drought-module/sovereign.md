@@ -1,3 +1,10 @@
+---
+title: Data Sovereignty
+parent: Dynamic Drought Module
+grand_parent: Tool Guides
+nav_order: 3
+---
+
 # Data Sovereignty
 
 ## Prompt

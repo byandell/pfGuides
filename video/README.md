@@ -1,3 +1,9 @@
+---
+title: Videos
+nav_order: 3
+has_children: true
+---
+
 # Patrick Freeland Videos
 
 Timestamped outlines and reference tables for the three-part NSF-funded webinar series moderated by Patrick Freeland on the [American Indian Higher Education Consortium (AIHEC) YouTube channel](https://www.youtube.com/@americanindianhighereducat1437).

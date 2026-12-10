@@ -1,3 +1,9 @@
+---
+title: "Part III: Paths Forward & Potential Resources"
+parent: Videos
+nav_order: 3
+---
+
 # Advanced Manufacturing in Tribal Nations — Part III: Paths Forward & Potential Resources
 
 - **Video**: [Advanced Manufacturing in Tribal Nations Part III](https://www.youtube.com/watch?v=5EzwkM1wUeo)

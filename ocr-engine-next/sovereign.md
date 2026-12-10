@@ -1,3 +1,10 @@
+---
+title: Data Sovereignty
+parent: OCR Engine Next
+grand_parent: Tool Guides
+nav_order: 3
+---
+
 # Data Sovereignty and TSDF Integration
 
 `ocr-engine-next` is a local-first, source-available Rust OCR and document-understanding engine built for Tribal-government documents. It treats data sovereignty as an architectural invariant enforced by tests and CI, while adapting the **Tiered Sovereign Data Framework (TSDF)** IEEE 2890-2025 provenance profile without hardcoding any external classification vocabulary into the engine.

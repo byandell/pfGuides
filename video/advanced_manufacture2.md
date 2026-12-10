@@ -1,3 +1,9 @@
+---
+title: "Part II: What Works for Indian Country"
+parent: Videos
+nav_order: 2
+---
+
 # Advanced Manufacturing in Tribal Nations — Part II: What Works for Indian Country
 
 - **Video**: [Advanced Manufacturing in Tribal Nations Part II: What Works for Indian Country](https://www.youtube.com/watch?v=lehb7-IMgjE)

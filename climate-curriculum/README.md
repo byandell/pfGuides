@@ -1,3 +1,10 @@
+---
+title: Climate Curriculum
+parent: Tool Guides
+nav_order: 8
+has_children: true
+---
+
 # Climate Change Curriculum
 
 Guides for the **Climate Change Curriculum** (`climate-curriculum`)—an offline-capable workshop site built locally with Python into a self-contained `docs/` directory served via GitHub Pages.

@@ -1,3 +1,8 @@
+---
+title: Home
+nav_order: 1
+---
+
 # pfGuides
 
 Guides associated with
@@ -28,20 +33,20 @@ while using a data sovereignty framework.
 
 | Website | Guides |
 | --- | --- |
-| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guides](dynamic-drought-module) |
-| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework) |
-| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum) |
-| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel) |
-| [ResIST](https://atniclimate.github.io/ResIST/) | [guides](ResIST) |
-| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force) |
-| [climate-action-taskforce](https://atniclimate.github.io/climate-action-taskforce/) | [guides](climate-action-taskforce) |
-| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA) |
+| [dynamic-drought-module](https://atniclimate.github.io/dynamic-drought-module/) | [guides](dynamic-drought-module/) |
+| [TieredSovereignDataFramework](https://atniclimate.github.io/TieredSovereignDataFramework/) | [guides](TieredSovereignDataFramework/) |
+| [climate-curriculum](https://atniclimate.github.io/climate-curriculum/) | [guides](climate-curriculum/) |
+| [policy-sentinel](https://atniclimate.github.io/policy-sentinel/) | [guides](policy-sentinel/) |
+| [ResIST](https://atniclimate.github.io/ResIST/) | [guides](ResIST/) |
+| [atni-task-force](https://atniclimate.github.io/atni-task-force/) | [guides](atni-task-force/) |
+| [climate-action-taskforce](https://atniclimate.github.io/climate-action-taskforce/) | [guides](climate-action-taskforce/) |
+| [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA/) |
 
 Websites are `https://atniclimate.github.io/[tool]/`;
 repositories are `https://github.com/atniclimate/[tool]/`;
 guides live in folders of this repo as `[tool]/README.md` and `[tool]/[topic].md` files.
 One tool,
-[ocr-engine-next](ocr-engine-next),
+[ocr-engine-next](ocr-engine-next/),
 is not included in the above table as it is a private repo.
 However, it is useful to examine
 how it keeps material private for sovereignty reasons.
@@ -84,6 +89,7 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 ## Videos
 
 - [Patrick Freeland Videos](video/README.md) — Timestamped outlines and reference tables for the 3-part AIHEC *Advanced Manufacturing in Tribal Nations* webinar series.
+- [Chats & Planning Notes](chats/README.md) — Recorded refactoring plans and workflow notes for `pfGuides`.
 
 ## Document Tools Pages
 

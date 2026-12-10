@@ -1,0 +1,47 @@
+title: pfGuides
+description: >-
+  Guides to Patrick Freeland's ATNI Climate serverless tools, data sovereignty
+  frameworks, and AIHEC video outlines.
+url: https://byandell.github.io
+baseurl: /pfGuides
+
+theme: just-the-docs
+color_scheme: light
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-seo-tag
+
+relative_links:
+  enabled: true
+  collections: true
+
+readme_index:
+  enabled: true
+  remove_originals: false
+  with_frontmatter: true
+
+mermaid:
+  version: "10.9.1"
+
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "pfGuides on GitHub":
+    - "https://github.com/byandell/pfGuides"
+  "ATNI Climate":
+    - "https://github.com/atniclimate"
+  "Document Tools":
+    - "https://byandell.github.io/DocumentTools/"
+aux_links_new_tab: true
+
+exclude:
+  - video/transcripts/
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

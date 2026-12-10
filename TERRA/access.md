@@ -1,3 +1,10 @@
+---
+title: Data Access
+parent: TERRA
+grand_parent: Tool Guides
+nav_order: 2
+---
+
 # Data Access
 
 ## Prompt

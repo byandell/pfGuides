@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: Climate Curriculum
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # Climate Change Curriculum
 
 ## Prompt

@@ -1,3 +1,10 @@
+---
+title: Data Sovereignty
+parent: Policy Sentinel
+grand_parent: Tool Guides
+nav_order: 3
+---
+
 # Data Sovereignty & Tiered Sovereign Data Framework (TSDF)
 
 Policy Sentinel is a sovereignty-centered policy monitoring tool developed by ATNI Climate. Tribal Nations decide what a federal rule or state bill means for their own work; Policy Sentinel locates official records, preserves provenance back to the originating agency or legislature, and enforces technical boundaries so private, personal, or sovereign data does not leak into public surfaces.

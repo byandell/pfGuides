@@ -1,3 +1,10 @@
+---
+title: Data Sovereignty
+parent: TERRA
+grand_parent: Tool Guides
+nav_order: 3
+---
+
 # Data Sovereignty and TSDF in TERRA
 
 This document summarizes how the `TERRA` repository approaches Indigenous data sovereignty in its own static site and how it represents the **Tiered Sovereign Data Framework (TSDF)** across the nine-application ATNI TERRA portfolio.

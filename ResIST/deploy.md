@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: ResIST
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # Deploy ResIST
 
 ## Prompt
@@ -44,21 +51,21 @@ flowchart TD
 ### How ResIST Differs from the Guide's Existing Patterns
 
 1. **Strict Separation of Code (`main`) and Published Corpus (`gh-pages`)**
-   - `main` tracks only Python code and the zero-build frontend in [pages/](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/pages/index.html). Corpus data stays in the gitignored `datapool/` ([datapool/README.md](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/datapool/README.md), [.gitignore](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/.gitignore)), enforced by [scripts/hooks/pre-commit](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/scripts/hooks/pre-commit) (which blocks `.db`/`.sqlite*` files and contact details).
+   - `main` tracks only Python code and the zero-build frontend in [pages/](https://github.com/atniclimate/ResIST/blob/main/pages/index.html). Corpus data stays in the gitignored `datapool/` ([datapool/README.md](https://github.com/atniclimate/ResIST/blob/main/datapool/README.md), [.gitignore](https://github.com/atniclimate/ResIST/blob/main/.gitignore)), enforced by [scripts/hooks/pre-commit](https://github.com/atniclimate/ResIST/blob/main/scripts/hooks/pre-commit) (which blocks `.db`/`.sqlite*` files and contact details).
    - Because there are no `.github/workflows/` runners, GitHub never sees the raw pool. Publishing `RESIST_DATA_DIR/exchange/pages/` to the `gh-pages` branch is a deliberate, manual operator step.
 
 2. **Offline Allow-List Database Export & Governance Gate**
-   - [scripts/build_pages.py](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/scripts/build_pages.py) runs offline (`netguard.install()`) against a consistent SQLite snapshot and refuses to build if any record is non-T0, quarantined, unlisted in the ATNI manifest, orphaned, or linked to edges above T0.
+   - [scripts/build_pages.py](https://github.com/atniclimate/ResIST/blob/main/scripts/build_pages.py) runs offline (`netguard.install()`) against a consistent SQLite snapshot and refuses to build if any record is non-T0, quarantined, unlisted in the ATNI manifest, orphaned, or linked to edges above T0.
    - Instead of filtering a copy of the pool database, it constructs a fresh `resolutions.db` from an explicit `ALLOW` schema (`resolution`, `statement`, `citation`, `sponsor`), excludes copies/drafts (finals only), masks emails/phone numbers, rebuilds `resolution_fts` (FTS5) and anchored `cite` spans, and writes `build.json` (with `db_sha256`), `capabilities.json` (`face: "static"`), and `.nojekyll`.
 
 3. **Dual-Face Local Verification Before Publishing**
-   - The same [pages/](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/pages/index.html) UI runs locally in two modes, both validating `exchange/pages/` against current pool policy via [export_files.py](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/resist/web/export_files.py):
-     - [scripts/serve_pages.py](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/scripts/serve_pages.py) (`127.0.0.1:8765`) previews the static site.
-     - [resist/web/pages.py](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/resist/web/pages.py) (`127.0.0.1:8000/app/`) mounts it inside FastAPI with `face: "local"` (enabling local reports and strict `connect-src 'self'` CSP).
+   - The same [pages/](https://github.com/atniclimate/ResIST/blob/main/pages/index.html) UI runs locally in two modes, both validating `exchange/pages/` against current pool policy via [export_files.py](https://github.com/atniclimate/ResIST/blob/main/resist/web/export_files.py):
+     - [scripts/serve_pages.py](https://github.com/atniclimate/ResIST/blob/main/scripts/serve_pages.py) (`127.0.0.1:8765`) previews the static site.
+     - [resist/web/pages.py](https://github.com/atniclimate/ResIST/blob/main/resist/web/pages.py) (`127.0.0.1:8000/app/`) mounts it inside FastAPI with `face: "local"` (enabling local reports and strict `connect-src 'self'` CSP).
 
 4. **Zero-Egress Page Load + Opt-In Edge Lookup**
-   - `@sqlite.org/sqlite-wasm` is vendored under `pages/vendor/sqlite-wasm/`. On load, [pages/db.js](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/pages/db.js) verifies `resolutions.db` against `build.json`'s `db_sha256` with Web Crypto and runs all FTS5 queries, drafting, and `.docx` generation in memory.
-   - Only when a user explicitly clicks a lookup in the static face does [pages/sentinel.js](file:///Users/brianyandell/Documents/GitHub/pf/ResIST/pages/sentinel.js) query ATNI Climate's public Policy Sentinel Cloudflare Worker (`https://policy-sentinel-demo.atniclimate.workers.dev`) with normalized citation terms.
+   - `@sqlite.org/sqlite-wasm` is vendored under `pages/vendor/sqlite-wasm/`. On load, [pages/db.js](https://github.com/atniclimate/ResIST/blob/main/pages/db.js) verifies `resolutions.db` against `build.json`'s `db_sha256` with Web Crypto and runs all FTS5 queries, drafting, and `.docx` generation in memory.
+   - Only when a user explicitly clicks a lookup in the static face does [pages/sentinel.js](https://github.com/atniclimate/ResIST/blob/main/pages/sentinel.js) query ATNI Climate's public Policy Sentinel Cloudflare Worker (`https://policy-sentinel-demo.atniclimate.workers.dev`) with normalized citation terms.
 
 ### Matrix Entry (for `DocumentTools/github/serverless.md`)
 

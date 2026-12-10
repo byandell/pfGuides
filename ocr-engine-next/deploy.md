@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: OCR Engine Next
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # Deploy
 
 ## Prompt

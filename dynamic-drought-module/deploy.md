@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: Dynamic Drought Module
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # Dynamic Drought Module
 
 ## Prompt

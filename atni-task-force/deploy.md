@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: ATNI Task Force
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # ATNI Task Force
 
 ## Prompts

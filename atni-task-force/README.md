@@ -1,3 +1,10 @@
+---
+title: ATNI Task Force
+parent: Tool Guides
+nav_order: 6
+has_children: true
+---
+
 # ATNI Task Force
 
 Guides for the **ATNI Task Force** (`atni-task-force`) static site—a gated isolated-root (`site/`) GitHub Pages deployment that separates local Python data harvesting from static web delivery.

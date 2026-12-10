@@ -1,3 +1,10 @@
+---
+title: Deploy
+parent: Policy Sentinel
+grand_parent: Tool Guides
+nav_order: 1
+---
+
 # Policy Sentinel
 
 ## Prompt

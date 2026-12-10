@@ -1,3 +1,10 @@
+---
+title: Policy Sentinel
+parent: Tool Guides
+nav_order: 3
+has_children: true
+---
+
 # Policy Sentinel
 
 Guides for **Policy Sentinel** (`policy-sentinel`)—a Preact/TypeScript static site hosted on GitHub Pages paired with a read-only Cloudflare Worker edge proxy for keyed government APIs.
