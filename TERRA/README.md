@@ -18,6 +18,12 @@ Guides for **Tribal Environmental Resilience and Resource Analytics (TERRA)** (`
 - [Data Access](access.md) — Embedded static JSON, pre-baked GeoBase 3D tiles, and opt-in external embeds.
 - [Data Sovereignty](sovereign.md) — Static origin isolation and sovereignty boundaries across TERRA components.
 
+## Embedded Website
+
+<iframe src="https://atniclimate.github.io/TERRA/"
+ title="TERRA"
+ width="100%" height="600px"></iframe>
+
 ---
 
 [Back to pfGuides](../README.md)

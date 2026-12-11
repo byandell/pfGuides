@@ -18,6 +18,12 @@ Guides for the **ATNI Task Force** (`atni-task-force`) static site—a gated iso
 - [Data Access](access.md) — Build-time data pulls vs. static, same-origin runtime delivery.
 - [Data Sovereignty](sovereign.md) — Tiered Sovereign Data Framework enforcement and T0/T1 release boundary gates.
 
+## Embedded Website
+
+<iframe src="https://atniclimate.github.io/atni-task-force/"
+ title="ATNI Task Force"
+ width="100%" height="600px"></iframe>
+
 ---
 
 [Back to pfGuides](../README.md)

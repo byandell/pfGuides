@@ -18,6 +18,12 @@ Guides for the **Climate Action Task Force** (`climate-action-taskforce`)—a bu
 - [Data Access](access.md) — Offline authoring-time web fetches and same-origin frozen JSON loading with runtime SHA-256 shard verification.
 - [Data Sovereignty](sovereign.md) — Strict T0 public scope, zero surveillance, provenance qualification, and interactive TSDF presentation.
 
+## Embedded Website
+
+<iframe src="https://atniclimate.github.io/climate-action-taskforce/"
+ title="Climate Action Task Force"
+ width="100%" height="600px"></iframe>
+
 ---
 
 [Back to pfGuides](../README.md)

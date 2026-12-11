@@ -18,6 +18,12 @@ Guides for **ResIST** (`ResIST`)—a public ATNI resolution archive with in-brow
 - [Data Access](access.md) — Zero-egress page load from same-origin static files, opt-in Policy Sentinel Worker lookups, and outbound PDF links.
 - [Data Sovereignty](sovereign.md) — Fail-closed TSDF (`T0`–`T3`) manifest derivation, monotonic tier propagation, and T0-only release gates.
 
+## Embedded Website
+
+<iframe src="https://atniclimate.github.io/ResIST/"
+ title="ResIST"
+ width="100%" height="600px"></iframe>
+
 ---
 
 [Back to pfGuides](../README.md)

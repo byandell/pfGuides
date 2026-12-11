@@ -18,6 +18,12 @@ Guides for the **Dynamic Drought Module (DDM)** (`dynamic-drought-module`)—a s
 - [Data Access](access.md) — Direct browser-to-agency APIs, HTTP `Range`-streamed PMTiles, Cloudflare Workers, and scheduled snapshots.
 - [Data Sovereignty](sovereign.md) — Live authority reads and data stewardship boundaries.
 
+## Embedded Website
+
+<iframe src="https://atniclimate.github.io/dynamic-drought-module/"
+ title="Dynamic Drought Module"
+ width="100%" height="600px"></iframe>
+
 ---
 
 [Back to pfGuides](../README.md)

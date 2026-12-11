@@ -18,6 +18,12 @@ Guides for **Policy Sentinel** (`policy-sentinel`)—a Preact/TypeScript static 
 - [Data Access](access.md) — Cloudflare Worker edge proxy for live government APIs and SHA-256-verified static lookup shards.
 - [Data Sovereignty](sovereign.md) — Privacy guardrails, strict host allowlists, and local/Nation-authorized boundaries.
 
+## Embedded Website
+
+<iframe src="https://atniclimate.github.io/policy-sentinel/"
+ title="Policy Sentinel"
+ width="100%" height="600px"></iframe>
+
 ---
 
 [Back to pfGuides](../README.md)
