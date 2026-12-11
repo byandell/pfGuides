@@ -23,6 +23,12 @@ Guides for the **Climate Change Curriculum** (`climate-curriculum`)—an offline
  title="Climate Change Curriculum"
  width="100%" height="600px"></iframe>
 
+**Note:** This embedded website displays properly in
+<https://byandell.github.io/pfGuides>
+but will only show `<iframe>` text in the GitHub repo.
+See
+[Document Tools: Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed.html) for more information.
+
 ---
 
 [Back to pfGuides](../README.md)
