@@ -6,11 +6,11 @@ nav_order: 4
 
 # AIHEC Series Notes
 
-- [Extraction Results](#extraction-results)
+- [Video Summaries](#video-summaries)
 - [Prompts & Decisions Recorded](#prompts--decisions-recorded)
 - [Series-Specific Caveats & Attribution](#series-specific-caveats--attribution)
 
-## Extraction Results
+## Video Summaries
 
 | Video | ID | Upload Date | Duration | Captions | Normalized Blocks | Output Outline |
 | --- | --- | --- | --- | --- | --- | --- |

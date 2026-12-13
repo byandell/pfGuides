@@ -8,9 +8,8 @@ has_children: true
 
 Timestamped outlines and reference tables for the three-part NSF-funded webinar series moderated by Patrick Freeland on the [American Indian Higher Education Consortium (AIHEC) YouTube channel](https://www.youtube.com/@americanindianhighereducat1437).
 
-See [AIHEC Series Notes](aihec.md) and
-[Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html)
-for workflow to create these video outlines.
+- [Advanced Manufacturing in Tribal Nations](#advanced-manufacturing-in-tribal-nations)
+- [Video Creation Notes](#video-creation-notes)
 
 ## Advanced Manufacturing in Tribal Nations
 
@@ -44,6 +43,17 @@ Connects 37-TCU institutional realities (6/6 teaching loads, net value-add partn
 | **Part I** | [advanced_manufacture1.md](advanced_manufacture1.md) | [Watch Part I](https://www.youtube.com/watch?v=EJWq1da3HYc) | 2024-04-01 | 1:21:50 |
 | **Part II** | [advanced_manufacture2.md](advanced_manufacture2.md) | [Watch Part II](https://www.youtube.com/watch?v=lehb7-IMgjE) | 2024-04-16 | 1:22:49 |
 | **Part III** | [advanced_manufacture3.md](advanced_manufacture3.md) | [Watch Part III](https://www.youtube.com/watch?v=5EzwkM1wUeo) | 2024-04-29 | 1:35:43 |
+
+## Video Creation Notes
+
+See [AIHEC Series Notes](aihec.md) about how videos were processed.
+See [Document Tools](https://byandell.github.io/DocumentTools) on
+[Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html).
+The videos are embedded in each outline page (Cmd/Ctrl-click to open on YouTube).
+Click any timestamp below the embedded player to begin at that section.
+In the GitHub repo view, the `<iframe>` embedding is not rendered and timestamp links open YouTube directly.
+See more about how to
+[Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed.html).
 
 ---
 

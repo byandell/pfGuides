@@ -24,8 +24,6 @@ nav_order: 1
  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
  allowfullscreen></iframe>
 
-**Note:** On <https://byandell.github.io/pfGuides>, clicking any timestamp link below seeks this embedded player in place (Cmd/Ctrl-click to open on YouTube). In the GitHub repo view, the `<iframe>` is not rendered and timestamp links open YouTube directly. See [Document Tools: Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed.html).
-
 ## Executive Summary
 
 Part I of AIHEC's NSF-funded *Advanced Manufacturing in Tribal Nations* webinar series addresses the foundational question **"What is Advanced Manufacturing?"** and contextualizes it specifically for Tribal Colleges and Universities (TCUs) and Indian Country. Host Patrick Freeland and project manager Dr. Stephen Catt frame the three-part series around advancing tribal sovereignty, economic growth, cultural revitalization, and environmental stewardship. Panelists from Sandia National Laboratories (Dr. Stan Atcitty and Dr. Andrew Kustas), the New Collar Network / MIT Fab Lab Santa Fe (Sarah Boisvert), and the National Coalition of Advanced Technology Centers (Craig McAtee) connect Indigenous craftsmanship and language with modern metal 3D printing, Industry 4.0/mechatronics, stackable credentials, and competency-based education. Together, they emphasize that advanced manufacturing is ultimately about **talent, human creativity, and hands-on capability**—offering TCUs and tribal communities accessible, high-value pathways (from digital badges and microfactories to manufacturing sovereignty) without requiring every learner to follow a traditional four-year or PhD track.
