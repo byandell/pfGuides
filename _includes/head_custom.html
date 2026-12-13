@@ -9,7 +9,9 @@ document.addEventListener("DOMContentLoaded", function () {
   var speakerNameSpan = null;
   var sinceWrap = null;
   var sinceLink = null;
+  var timeSpan = null;
   var currentStart = null;
+  var lastSec = -1;
   var pollTimer = null;
 
   function formatTime(sec) {
@@ -35,6 +37,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function updateSpeaker(sec) {
     if (!speakerNameSpan) return;
+    var secInt = Math.max(0, Math.floor(sec));
+    if (timeSpan && secInt !== lastSec) {
+      lastSec = secInt;
+      timeSpan.textContent = formatTime(secInt);
+    }
     var entry = speakerEntryAt(sec);
     if (!entry) {
       if (currentStart !== null || speakerNameSpan.textContent !== "—") {
@@ -87,6 +94,7 @@ document.addEventListener("DOMContentLoaded", function () {
       sinceLink.addEventListener("click", function (ev) {
         ev.preventDefault();
         if (currentStart === null) return;
+        updateSpeaker(currentStart);
         if (playerReady && player && typeof player.seekTo === "function") {
           player.seekTo(currentStart, true);
           player.playVideo();
@@ -96,9 +104,14 @@ document.addEventListener("DOMContentLoaded", function () {
       });
       sinceWrap.appendChild(sinceLink);
       sinceWrap.appendChild(document.createTextNode(")"));
+      var timeSep = document.createTextNode(" | ");
+      timeSpan = document.createElement("span");
+      timeSpan.textContent = "00:00:00";
       status.appendChild(label);
       status.appendChild(speakerNameSpan);
       status.appendChild(sinceWrap);
+      status.appendChild(timeSep);
+      status.appendChild(timeSpan);
       iframe.insertAdjacentElement("afterend", status);
     }
 
