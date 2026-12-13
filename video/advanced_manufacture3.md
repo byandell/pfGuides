@@ -2,6 +2,17 @@
 title: "Part III: Paths Forward & Potential Resources"
 parent: Videos
 nav_order: 3
+speakers:
+  - [17, "Patrick Freeland"]
+  - [110, "Dr. Stephen Catt"]
+  - [242, "Patrick Freeland"]
+  - [398, "Dr. Stephen Catt"]
+  - [866, "Dr. John Phillips"]
+  - [1920, "Dr. Stephen Catt"]
+  - [2046, "Bob Graff"]
+  - [3599, "Bob Graff & Dr. Stephen Catt"]
+  - [3766, "Jen Smith"]
+  - [5557, "Dr. Stephen Catt"]
 ---
 
 # Advanced Manufacturing in Tribal Nations — Part III: Paths Forward & Potential Resources

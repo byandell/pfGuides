@@ -2,6 +2,26 @@
 title: "Part II: What Works for Indian Country"
 parent: Videos
 nav_order: 2
+speakers:
+  - [15, "Patrick Austin Freeland"]
+  - [45, "Dr. Stephen Catt"]
+  - [333, "Patrick Austin Freeland"]
+  - [456, "Nick Bitner"]
+  - [1743, "Patrick Austin Freeland"]
+  - [1806, "Karen Cwelch"]
+  - [1932, "Ryan Po"]
+  - [2117, "Karen Cwelch & Ryan Po"]
+  - [2512, "Ryan Po"]
+  - [2888, "Patrick Austin Freeland"]
+  - [2979, "Dr. Stephen Catt"]
+  - [3729, "Nick Bitner"]
+  - [3916, "Ryan Po"]
+  - [4037, "Patrick Austin Freeland"]
+  - [4069, "Nick Bitner"]
+  - [4347, "Patrick Austin Freeland"]
+  - [4439, "Karen Cwelch"]
+  - [4592, "Ryan Po"]
+  - [4867, "Patrick Austin Freeland"]
 ---
 
 # Advanced Manufacturing in Tribal Nations — Part II: What Works for Indian Country

@@ -2,6 +2,26 @@
 title: "Part I: Definitions & Talent Foundation"
 parent: Videos
 nav_order: 1
+speakers:
+  - [18, "Patrick Freeland"]
+  - [49, "Dr. Stephen Catt"]
+  - [140, "Patrick Freeland"]
+  - [266, "Dr. Stan Atcitty"]
+  - [670, "Dr. Andrew Kustas"]
+  - [1254, "Dr. Stan Atcitty"]
+  - [1314, "Sarah Boisvert"]
+  - [1996, "Craig McAtee"]
+  - [3448, "Patrick Freeland"]
+  - [3658, "Dr. Stan Atcitty"]
+  - [3954, "Sarah Boisvert"]
+  - [4141, "Patrick Freeland"]
+  - [4202, "Craig McAtee"]
+  - [4519, "Lisa (NWIC)"]
+  - [4550, "Dr. Stan Atcitty"]
+  - [4582, "Sarah Boisvert"]
+  - [4645, "Craig McAtee"]
+  - [4677, "Patrick Freeland"]
+  - [4737, "Dr. Stephen Catt"]
 ---
 
 # Advanced Manufacturing in Tribal Nations — Part I

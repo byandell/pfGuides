@@ -1,12 +1,62 @@
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var iframe = document.getElementById("yt-player");
+  var speakers = {% if page.speakers %}{{ page.speakers | jsonify }}{% else %}null{% endif %};
   var embedId = null;
   var player = null;
   var playerReady = false;
   var pendingSeek = null;
+  var speakerSpan = null;
+  var pollTimer = null;
+
+  function speakerAt(sec) {
+    if (!speakers || !speakers.length) return "—";
+    var current = "—";
+    for (var i = 0; i < speakers.length; i++) {
+      if (sec >= speakers[i][0]) {
+        current = speakers[i][1];
+      } else {
+        break;
+      }
+    }
+    return current;
+  }
+
+  function updateSpeaker(sec) {
+    if (!speakerSpan) return;
+    speakerSpan.textContent = speakerAt(sec);
+  }
+
+  function stopPolling() {
+    if (pollTimer !== null) {
+      clearInterval(pollTimer);
+      pollTimer = null;
+    }
+  }
+
+  function startPolling() {
+    if (!speakerSpan || pollTimer !== null) return;
+    pollTimer = setInterval(function () {
+      if (playerReady && player && typeof player.getCurrentTime === "function") {
+        updateSpeaker(player.getCurrentTime());
+      }
+    }, 500);
+  }
 
   if (iframe) {
+    if (speakers && speakers.length) {
+      var status = document.createElement("p");
+      status.id = "yt-speaker";
+      status.style.marginTop = "0.4em";
+      var label = document.createElement("strong");
+      label.textContent = "Current speaker: ";
+      speakerSpan = document.createElement("span");
+      speakerSpan.textContent = "—";
+      status.appendChild(label);
+      status.appendChild(speakerSpan);
+      iframe.insertAdjacentElement("afterend", status);
+    }
+
     var m = iframe.src.match(/youtube\.com\/embed\/([A-Za-z0-9_-]+)/);
     if (m) {
       embedId = m[1];
@@ -20,7 +70,23 @@ document.addEventListener("DOMContentLoaded", function () {
               if (pendingSeek !== null) {
                 player.seekTo(pendingSeek, true);
                 player.playVideo();
+                updateSpeaker(pendingSeek);
                 pendingSeek = null;
+              } else if (typeof player.getCurrentTime === "function") {
+                updateSpeaker(player.getCurrentTime());
+              }
+            },
+            onStateChange: function (ev) {
+              if (typeof YT !== "undefined" && ev.data === YT.PlayerState.PLAYING) {
+                if (typeof player.getCurrentTime === "function") {
+                  updateSpeaker(player.getCurrentTime());
+                }
+                startPolling();
+              } else {
+                stopPolling();
+                if (playerReady && player && typeof player.getCurrentTime === "function") {
+                  updateSpeaker(player.getCurrentTime());
+                }
               }
             }
           }
@@ -67,6 +133,7 @@ document.addEventListener("DOMContentLoaded", function () {
           return;
         }
         ev.preventDefault();
+        updateSpeaker(secs);
         if (playerReady && player && typeof player.seekTo === "function") {
           player.seekTo(secs, true);
           player.playVideo();
