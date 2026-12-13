@@ -29,14 +29,14 @@ and
 
 ## Synthetic Monorepo Architecture
 
-`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#6-synthetic-monorepo)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary in `../`, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
+`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#6-synthetic-monorepo)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
 
 ```mermaid
 %%{init: {'theme': 'default'}}%%
 flowchart TB
   subgraph PF["ATNI Climate Tool Repos"]
     direction LR
-    PUB["8 Public Web & Framework Repos (../)"]
+    PUB["8 Public Web & Framework Repos"]
     PRIV["Private Local-Only Repo (ocr-engine-next)"]
     VID["AIHEC YouTube Webinar Series (Parts I-III)"]
   end
@@ -79,9 +79,9 @@ while using a data sovereignty framework.
 | [climate-action-taskforce](https://atniclimate.github.io/climate-action-taskforce/) | [guides](climate-action-taskforce/) |
 | [TERRA](https://atniclimate.github.io/TERRA/) | [guides](TERRA/) |
 
-Websites are `https://atniclimate.github.io/[tool]/`;
-repositories are `https://github.com/atniclimate/[tool]/`;
-guides live in folders of this repo as `[tool]/README.md` and `[tool]/[topic].md` files.
+Websites are `https://atniclimate.github.io/<tool>/`;
+repositories are `https://github.com/atniclimate/<tool>/`;
+guides live in folders of this repo as `<tool>/README.md` and `<tool>/[topic].md` files.
 One tool,
 [ocr-engine-next](ocr-engine-next/),
 is not included in the above table as it is a private repo.
@@ -93,11 +93,11 @@ were used to develop these guides:
 
 - *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
 as a guide, explain concisely how this repo gets deployed.
-`https://atniclimate.github.io/[tool]/`. Avoid duplication of content. Use mermaid for any flowchart.*
+`https://atniclimate.github.io/<tool>/`. Avoid duplication of content. Use mermaid for any flowchart.*
 - *How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.*
-- *Document in a concise way how this `[tool]` approaches data sovereignty and uses the [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/).*
-- *Using [Document Tools: Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) as a guide, document the repository archetype, folder layout, boundary design, and `.agents` / cross-repo fit of `../[tool]` in `[tool]/design.md` without duplicating `deploy.md`, `access.md`, or `sovereign.md`.*
-- *Check if `../pfGuides/[tool]/deploy.md` needs updates based on recent changes to this repo.*
+- *Document in a concise way how this `<tool>` approaches data sovereignty and uses the [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/).*
+- *Using [Document Tools: Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) as a guide, document the repository archetype, folder layout, boundary design, and `.agents` / cross-repo fit of `../<tool>` in `<tool>/design.md` without duplicating `deploy.md`, `access.md`, or `sovereign.md`.*
+- *Check if `../pfGuides/<tool>/deploy.md` needs updates based on recent changes to this repo.*
 
 The first prompt was actually boot-strapped from an initial prompt for the
 `dynamic-drought-module`.
