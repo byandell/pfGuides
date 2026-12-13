@@ -6,25 +6,52 @@ document.addEventListener("DOMContentLoaded", function () {
   var player = null;
   var playerReady = false;
   var pendingSeek = null;
-  var speakerSpan = null;
+  var speakerNameSpan = null;
+  var sinceWrap = null;
+  var sinceLink = null;
+  var currentStart = null;
   var pollTimer = null;
 
-  function speakerAt(sec) {
-    if (!speakers || !speakers.length) return "—";
-    var current = "—";
+  function formatTime(sec) {
+    var s = Math.max(0, Math.floor(sec));
+    var h = Math.floor(s / 3600);
+    var m = Math.floor((s % 3600) / 60);
+    var r = s % 60;
+    return (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r;
+  }
+
+  function speakerEntryAt(sec) {
+    if (!speakers || !speakers.length) return null;
+    var entry = null;
     for (var i = 0; i < speakers.length; i++) {
       if (sec >= speakers[i][0]) {
-        current = speakers[i][1];
+        entry = { start: speakers[i][0], name: speakers[i][1] };
       } else {
         break;
       }
     }
-    return current;
+    return entry;
   }
 
   function updateSpeaker(sec) {
-    if (!speakerSpan) return;
-    speakerSpan.textContent = speakerAt(sec);
+    if (!speakerNameSpan) return;
+    var entry = speakerEntryAt(sec);
+    if (!entry) {
+      if (currentStart !== null || speakerNameSpan.textContent !== "—") {
+        currentStart = null;
+        speakerNameSpan.textContent = "—";
+        sinceWrap.style.display = "none";
+      }
+      return;
+    }
+    if (entry.start === currentStart && speakerNameSpan.textContent === entry.name) {
+      return;
+    }
+    currentStart = entry.start;
+    speakerNameSpan.textContent = entry.name;
+    sinceLink.textContent = "since " + formatTime(entry.start);
+    sinceLink.title = "Restart " + entry.name + " at " + formatTime(entry.start);
+    sinceWrap.style.display = "";
   }
 
   function stopPolling() {
@@ -35,7 +62,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function startPolling() {
-    if (!speakerSpan || pollTimer !== null) return;
+    if (!speakerNameSpan || pollTimer !== null) return;
     pollTimer = setInterval(function () {
       if (playerReady && player && typeof player.getCurrentTime === "function") {
         updateSpeaker(player.getCurrentTime());
@@ -50,10 +77,28 @@ document.addEventListener("DOMContentLoaded", function () {
       status.style.marginTop = "0.4em";
       var label = document.createElement("strong");
       label.textContent = "Current speaker: ";
-      speakerSpan = document.createElement("span");
-      speakerSpan.textContent = "—";
+      speakerNameSpan = document.createElement("span");
+      speakerNameSpan.textContent = "—";
+      sinceWrap = document.createElement("span");
+      sinceWrap.style.display = "none";
+      sinceWrap.appendChild(document.createTextNode(" ("));
+      sinceLink = document.createElement("a");
+      sinceLink.href = "#yt-player";
+      sinceLink.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        if (currentStart === null) return;
+        if (playerReady && player && typeof player.seekTo === "function") {
+          player.seekTo(currentStart, true);
+          player.playVideo();
+        } else {
+          pendingSeek = currentStart;
+        }
+      });
+      sinceWrap.appendChild(sinceLink);
+      sinceWrap.appendChild(document.createTextNode(")"));
       status.appendChild(label);
-      status.appendChild(speakerSpan);
+      status.appendChild(speakerNameSpan);
+      status.appendChild(sinceWrap);
       iframe.insertAdjacentElement("afterend", status);
     }
 
