@@ -13,6 +13,19 @@ nav_order: 2
 - **Caption Source**: YouTube auto-generated English captions (extracted locally; raw transcripts excluded from Git)
 - **Series Navigation**: [Part I](advanced_manufacture1.md) | **Part II** | [Part III](advanced_manufacture3.md) | [Video Hub](README.md)
 
+## Embedded Video
+
+<iframe id="yt-player"
+ src="https://www.youtube.com/embed/lehb7-IMgjE?enablejsapi=1"
+ title="Advanced Manufacturing in Tribal Nations — Part II: What Works for Indian Country"
+ width="100%" height="450"
+ style="aspect-ratio: 16 / 9; height: auto;"
+ frameborder="0"
+ allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+ allowfullscreen></iframe>
+
+**Note:** On <https://byandell.github.io/pfGuides>, clicking any timestamp link below seeks this embedded player in place (Cmd/Ctrl-click to open on YouTube). In the GitHub repo view, the `<iframe>` is not rendered and timestamp links open YouTube directly. See [Document Tools: Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed.html).
+
 ## Executive Summary
 
 Part II of AIHEC's NSF-funded webinar series moves from defining advanced manufacturing (Part I) to examining concrete, working models for Indian Country. Instructor Nick Bitner demonstrates how a small, nimble Tribal College or University (TCU) program—built around ungraded, project-based learning, multi-purpose equipment, real-world prototyping contracts, and an emerging satellite-campus partnership with the University of North Dakota—places students into NASA and National Laboratory internships while solving local community needs. Archytas leaders Karen Cwelch and Ryan Po then present their "microfactory" model (under 2,000 sq. ft. and under \$100,000 investment) to show how tribally owned, for-profit contract manufacturing enterprises can transition communities from *builders* to *thinkers* to *IP creators* while keeping talent and wealth local. Dr. Stephen Catt frames these models within federal reshoring initiatives and the NIST Manufacturing Extension Partnership (MEP) network, arguing that tribal nations can "leapfrog" legacy industrial infrastructure, before panelists conclude with a candid Q&A on grant dependency, faculty burnout, small-TCU startup strategies, and engaging tribal leadership and business development partners.

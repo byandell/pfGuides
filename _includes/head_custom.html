@@ -1,0 +1,83 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var iframe = document.getElementById("yt-player");
+  var embedId = null;
+  var player = null;
+  var playerReady = false;
+  var pendingSeek = null;
+
+  if (iframe) {
+    var m = iframe.src.match(/youtube\.com\/embed\/([A-Za-z0-9_-]+)/);
+    if (m) {
+      embedId = m[1];
+      var prevReady = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () {
+        if (typeof prevReady === "function") prevReady();
+        player = new YT.Player("yt-player", {
+          events: {
+            onReady: function () {
+              playerReady = true;
+              if (pendingSeek !== null) {
+                player.seekTo(pendingSeek, true);
+                player.playVideo();
+                pendingSeek = null;
+              }
+            }
+          }
+        });
+      };
+      var tag = document.createElement("script");
+      tag.src = "https://www.youtube.com/iframe_api";
+      document.head.appendChild(tag);
+    }
+  }
+
+  function parseSeconds(t) {
+    if (!t) return null;
+    if (/^\d+s?$/.test(t)) return parseInt(t, 10);
+    var match = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+    if (!match) return null;
+    var secs =
+      (parseInt(match[1] || "0", 10) * 3600) +
+      (parseInt(match[2] || "0", 10) * 60) +
+      parseInt(match[3] || "0", 10);
+    return isNaN(secs) ? null : secs;
+  }
+
+  document.querySelectorAll('a[href*="youtube.com"], a[href*="youtu.be"]').forEach(function (a) {
+    var url;
+    try {
+      url = new URL(a.href);
+    } catch (e) {
+      return;
+    }
+
+    var vid = null;
+    if (url.hostname.indexOf("youtu.be") !== -1) {
+      vid = url.pathname.replace(/^\//, "");
+    } else if (url.pathname === "/watch") {
+      vid = url.searchParams.get("v");
+    }
+
+    var secs = parseSeconds(url.searchParams.get("t"));
+
+    if (embedId && vid === embedId && secs !== null) {
+      a.addEventListener("click", function (ev) {
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button !== 0) {
+          return;
+        }
+        ev.preventDefault();
+        if (playerReady && player && typeof player.seekTo === "function") {
+          player.seekTo(secs, true);
+          player.playVideo();
+        } else {
+          pendingSeek = secs;
+        }
+        iframe.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    } else {
+      a.target = "pfguides-video";
+    }
+  });
+});
+</script>
