@@ -29,7 +29,7 @@ readme_index:
   with_frontmatter: true
 
 mermaid:
-  version: "10.9.1"
+  version: "11.4.1"
 
 search_enabled: true
 heading_anchors: true

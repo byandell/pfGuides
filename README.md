@@ -32,6 +32,7 @@ and
 `pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#6-synthetic-monorepo)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary in `../`, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
 
 ```mermaid
+%%{init: {'theme': 'default'}}%%
 flowchart TB
   subgraph PF["ATNI Climate Tool Repos"]
     direction LR
