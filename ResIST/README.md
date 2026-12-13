@@ -17,6 +17,7 @@ Guides for **ResIST** (`ResIST`)—a public ATNI resolution archive with in-brow
 - [Deploy](deploy.md) — Offline local Python export (`scripts/build_pages.py`) to `gh-pages` and in-browser SQLite-WASM delivery.
 - [Data Access](access.md) — Zero-egress page load from same-origin static files, opt-in Policy Sentinel Worker lookups, and outbound PDF links.
 - [Data Sovereignty](sovereign.md) — Fail-closed TSDF (`T0`–`T3`) manifest derivation, monotonic tier propagation, and T0-only release gates.
+- [Repository Design](design.md) — Hybrid Python package + SQLite-WASM frontend layout and `main` vs. `gh-pages` branch separation.
 
 ## Embedded Website
 

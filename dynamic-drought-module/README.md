@@ -17,6 +17,7 @@ Guides for the **Dynamic Drought Module (DDM)** (`dynamic-drought-module`)—a s
 - [Deploy](deploy.md) — GitHub Actions CI/CD pipeline (`deploy.yml`) and post-deploy verification (`verify-live.yml`).
 - [Data Access](access.md) — Direct browser-to-agency APIs, HTTP `Range`-streamed PMTiles, Cloudflare Workers, and scheduled snapshots.
 - [Data Sovereignty](sovereign.md) — Live authority reads and data stewardship boundaries.
+- [Repository Design](design.md) — TypeScript/Vite + Cloudflare Workers app layout, `llms.txt`, and 7-workflow CI structure.
 
 ## Embedded Website
 

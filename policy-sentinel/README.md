@@ -17,6 +17,7 @@ Guides for **Policy Sentinel** (`policy-sentinel`)—a Preact/TypeScript static 
 - [Deploy](deploy.md) — Local build to `main:/docs` and Cloudflare Worker edge proxy deployment.
 - [Data Access](access.md) — Cloudflare Worker edge proxy for live government APIs and SHA-256-verified static lookup shards.
 - [Data Sovereignty](sovereign.md) — Privacy guardrails, strict host allowlists, and local/Nation-authorized boundaries.
+- [Repository Design](design.md) — Hybrid Preact/Vite SPA (`docs/`) + Cloudflare Worker (`worker/`) layout and schema boundaries.
 
 ## Embedded Website
 

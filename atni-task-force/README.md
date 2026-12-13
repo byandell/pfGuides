@@ -17,6 +17,7 @@ Guides for the **ATNI Task Force** (`atni-task-force`) static site—a gated iso
 - [Deploy](deploy.md) — Gated `site/` GitHub Actions workflow and local Python build pipeline.
 - [Data Access](access.md) — Build-time data pulls vs. static, same-origin runtime delivery.
 - [Data Sovereignty](sovereign.md) — Tiered Sovereign Data Framework enforcement and T0/T1 release boundary gates.
+- [Repository Design](design.md) — Hybrid Python/Node gated layout, `DATA-TIERS.md`, `CLAUDE.md`, and T1 `.gitignore` exclusions.
 
 ## Embedded Website
 

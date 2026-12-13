@@ -17,6 +17,7 @@ Guides for **Tribal Environmental Resilience and Resource Analytics (TERRA)** (`
 - [Deploy](deploy.md) — Isolated `site/` GitHub Actions Pages deployment with `.nojekyll`.
 - [Data Access](access.md) — Embedded static JSON, pre-baked GeoBase 3D tiles, and opt-in external embeds.
 - [Data Sovereignty](sovereign.md) — Static origin isolation and sovereignty boundaries across TERRA components.
+- [Repository Design](design.md) — Zero-build portfolio hub layout, root `.gitignore` allowlist, and isolated `site/` root.
 
 ## Embedded Website
 

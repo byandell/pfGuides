@@ -17,6 +17,7 @@ Guides for the **Climate Action Task Force** (`climate-action-taskforce`)—a bu
 - [Deploy](deploy.md) — Local Python data/report pipeline, local boundary gates (`scripts/validate_public.py`), and isolated `site/` GitHub Actions deployment.
 - [Data Access](access.md) — Offline authoring-time web fetches and same-origin frozen JSON loading with runtime SHA-256 shard verification.
 - [Data Sovereignty](sovereign.md) — Strict T0 public scope, zero surveillance, provenance qualification, and interactive TSDF presentation.
+- [Repository Design](design.md) — Hybrid Python report pipeline + isolated `site/` root, `AGENTS.md`, and local source exclusions.
 
 ## Embedded Website
 
