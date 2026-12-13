@@ -16,7 +16,7 @@ speakers:
   - [3954, "Sarah Boisvert"]
   - [4141, "Patrick Freeland"]
   - [4202, "Craig McAtee"]
-  - [4519, "Lisa (NWIC)"]
+  - [4519, "Lisa Redsteer"]
   - [4550, "Dr. Stan Atcitty"]
   - [4582, "Sarah Boisvert"]
   - [4645, "Craig McAtee"]
@@ -68,7 +68,7 @@ Part I of AIHEC's NSF-funded *Advanced Manufacturing in Tribal Nations* webinar 
 | [**Dr. Andrew Kustas**](https://www.youtube.com/watch?v=EJWq1da3HYc&t=670s) | Staff Researcher, Advanced Metal Processing Department, Sandia National Laboratories (~8 years); PhD in Materials Engineering ([00:11:10](https://www.youtube.com/watch?v=EJWq1da3HYc&t=670s)) | Captioned as "Andrew custus" |
 | [**Sarah Boisvert**](https://www.youtube.com/watch?v=EJWq1da3HYc&t=1314s) | Founder/Leader, New Collar Network; MIT Fab Lab Santa Fe operator; Fellow, Laser Institute of America; former owner of Potomac Photonics; Fab AI collaborator ([00:21:54](https://www.youtube.com/watch?v=EJWq1da3HYc&t=1314s)–[00:24:32](https://www.youtube.com/watch?v=EJWq1da3HYc&t=1472s)) | Captioned as "Sarah Bal" / "new caller Network" |
 | [**Craig McAtee**](https://www.youtube.com/watch?v=EJWq1da3HYc&t=1996s) | Leader, National Coalition of Advanced Technology Centers (NCATC, Cleveland, OH); 25 years industrial engineering at Swagelok; 7 years directing Cuyahoga Community College's Advanced Technology Center ([00:33:16](https://www.youtube.com/watch?v=EJWq1da3HYc&t=1996s)–[00:36:55](https://www.youtube.com/watch?v=EJWq1da3HYc&t=2215s)) | Captioned as "Craig mcy" |
-| [**Lisa**](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4519s) *(Audience Q&A)* | Engineering Outreach Coordinator, Northwest Indian College (NWIC) ([01:15:19](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4519s)) | First name only in transcript |
+| [**Lisa Redsteer**](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4519s) *(Audience Q&A)* | Engineering Outreach Coordinator, Northwest Indian College (NWIC) ([01:15:19](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4519s)) | First name only in transcript |
 
 ## Timestamped Outline
 
@@ -125,7 +125,7 @@ Part I of AIHEC's NSF-funded *Advanced Manufacturing in Tribal Nations* webinar 
   - Boisvert ([01:05:54](https://www.youtube.com/watch?v=EJWq1da3HYc&t=3954s)): COVID-19 Santa Fe Indian School mobile handwashing stations—tepee-inspired dowel frames with 3D-printed valves at 1/10th commercial cost, built for rugged terrain.
 - [01:09:01](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4141s) — **Q2 (Freeland → McAtee): Removing barriers for TCUs new to advanced manufacturing**
   - McAtee ([01:10:02](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4202s)): Adopt the NSF-funded **BILT (Business and Industry Leadership Team)** model—4 structured meetings (6 hours/year) where industry co-leads vote on Knowledge, Skills, and Abilities (KSAs) on a 1–4 scale while faculty map curriculum ([01:11:36](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4296s)).
-- [01:15:19](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4519s) — **Q3 (Lisa, Northwest Indian College → Panel): Campus visits, Zoom talks & workshops**
+- [01:15:19](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4519s) — **Q3 (Lisa Redsteer, Northwest Indian College → Panel): Campus visits, Zoom talks & workshops**
   - Atcitty offers an in-person energy lecture during an upcoming Northwest trip ([01:15:50](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4550s)); Boisvert offers Santa Fe Fab Lab workshops and North American/global Fab Lab meetings ([01:16:22](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4582s)); McAtee shares contact info ([01:17:25](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4645s)).
 
 ### 6. Wrap-Up & Preview of Parts II and III ([01:17:57](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4677s)–[01:21:50](https://www.youtube.com/watch?v=EJWq1da3HYc&t=4910s))
