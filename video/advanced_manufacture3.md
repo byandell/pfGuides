@@ -13,6 +13,21 @@ nav_order: 3
 - **Caption Source**: YouTube auto-generated English captions (extracted locally; raw transcripts excluded from Git)
 - **Series Navigation**: [Part I](advanced_manufacture1.md) | [Part II](advanced_manufacture2.md) | **Part III** | [Video Hub](README.md)
 
+- [Executive Summary](#executive-summary)
+- [Embedded Video](#embedded-video)
+- [Speakers & Panelists](#speakers--panelists)
+- [Timestamped Outline](#timestamped-outline)
+- [Interactive Exchanges & Chat Inquiries](#interactive-exchanges--chat-inquiries)
+- [Key Themes & Takeaways](#key-themes--takeaways)
+- [Mentioned Organizations, Programs & Resources](#mentioned-organizations-programs--resources)
+- [Acronyms & Terms Glossary](#acronyms--terms-glossary)
+- [Notable Quotes](#notable-quotes)
+- [Connections to `pfGuides`](#connections-to-pfguides)
+
+## Executive Summary
+
+Part III of AIHEC's NSF-funded webinar series (*Paths Forward & Potential Resources*) shifts from foundational definitions (Part I) and working models (Part II) to actionable strategies, institutional realities, industry playbooks, and federal funding pathways for Tribal Colleges and Universities (TCUs) and tribal communities. Dr. Stephen Catt frames how tribal nations—unburdened by Rust Belt industrial legacies—can "leapfrog" into distributed advanced manufacturing to retain youth and protect cultural continuity. Dr. John Phillips outlines the 37-institution TCU ecosystem, detailing faculty and resource constraints alongside principles for reciprocal, capacity-building partnerships. Bob Graff translates Industry 4.0 technologies (AI/ML, IoT, cybersecurity, AR/VR, cobots, drones, additive manufacturing) into a workforce playbook centered on asset mapping, sector partnerships, and dual-purpose smart-factory classrooms. Finally, Jen Smith (U.S. Department of Labor, stepping in for Robin Fernkas) maps the public workforce system (WIOA, Section 166, American Job Centers, Registered Apprenticeships), highlights Executive Order 14112 and OMB Uniform Guidance reforms reducing grant barriers for tribes, and details major competitive federal grant programs and free open-access curriculum repositories.
+
 ## Embedded Video
 
 <iframe id="yt-player"
@@ -23,10 +38,6 @@ nav_order: 3
  frameborder="0"
  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
  allowfullscreen></iframe>
-
-## Executive Summary
-
-Part III of AIHEC's NSF-funded webinar series (*Paths Forward & Potential Resources*) shifts from foundational definitions (Part I) and working models (Part II) to actionable strategies, institutional realities, industry playbooks, and federal funding pathways for Tribal Colleges and Universities (TCUs) and tribal communities. Dr. Stephen Catt frames how tribal nations—unburdened by Rust Belt industrial legacies—can "leapfrog" into distributed advanced manufacturing to retain youth and protect cultural continuity. Dr. John Phillips outlines the 37-institution TCU ecosystem, detailing faculty and resource constraints alongside principles for reciprocal, capacity-building partnerships. Bob Graff translates Industry 4.0 technologies (AI/ML, IoT, cybersecurity, AR/VR, cobots, drones, additive manufacturing) into a workforce playbook centered on asset mapping, sector partnerships, and dual-purpose smart-factory classrooms. Finally, Jen Smith (U.S. Department of Labor, stepping in for Robin Fernkas) maps the public workforce system (WIOA, Section 166, American Job Centers, Registered Apprenticeships), highlights Executive Order 14112 and OMB Uniform Guidance reforms reducing grant barriers for tribes, and details major competitive federal grant programs and free open-access curriculum repositories.
 
 ## Speakers & Panelists
 

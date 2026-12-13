@@ -102,3 +102,4 @@ based on discussion with and repos of Patrick along with the guides herein.
 - [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
 - [Access Data](https://byandell.github.io/DocumentTools/datasci/access.html)
 - [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign.html)
+- [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html)

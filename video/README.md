@@ -46,7 +46,7 @@ Connects 37-TCU institutional realities (6/6 teaching loads, net value-add partn
 
 ## Video Creation Notes
 
-See [AIHEC Series Notes](aihec.md) about how videos were processed.
+See [AIHEC Series Notes](aihec.md) about how these videos were processed.
 See [Document Tools](https://byandell.github.io/DocumentTools) on
 [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html).
 The videos are embedded in each outline page (Cmd/Ctrl-click to open on YouTube).
