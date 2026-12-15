@@ -9,7 +9,7 @@ nav_order: 3
 
 ## Archetype & Role
 
-**Hybrid Repository (Offline Python Generator + Self-Contained Static Workshop Site)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#4-hybrid-repository)).
+**Hybrid Repository (Offline Python Generator + Self-Contained Static Workshop Site)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)).
 
 `climate-curriculum` uses local Python generator and quality-gate scripts (`tools/`, `curriculum/`, `source/`) to assemble a completely offline-capable workshop site in `docs/`, published natively via `main:/docs` with zero runtime network dependencies.
 
@@ -36,7 +36,7 @@ climate-curriculum/
 ## AI / `.agents` & Cross-Repo Fit
 
 - Uses `CLAUDE.md` and `.claude/` (with `.claude/settings.local.json` gitignored) to encode curriculum build rules and private-folder boundaries for AI assistants.
-- Cited in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#sovereignty-boundary-gates--local-only-repos) for its deterministic quality gates and offline-first static packaging.
+- Cited in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) for its deterministic quality gates and offline-first static packaging.
 
 ---
 

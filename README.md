@@ -29,7 +29,7 @@ and
 
 ## Synthetic Monorepo Architecture
 
-`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#6-synthetic-monorepo)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
+`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
 
 ```mermaid
 %%{init: {'theme': 'default'}}%%

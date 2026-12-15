@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Hybrid Repository (Offline Python Data/Report Pipeline + Buildless Static Presentation)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#4-hybrid-repository)).
+**Hybrid Repository (Offline Python Data/Report Pipeline + Buildless Static Presentation)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)).
 
 `climate-action-taskforce` pairs offline Python data/report generation and validation (`scripts/`, `data/`, `tests/`) with a buildless static web presentation deployed from an isolated `site/` root.
 
@@ -38,7 +38,7 @@ climate-action-taskforce/
 ## AI / `.agents` & Cross-Repo Fit
 
 - Includes a root `AGENTS.md` defining repository conventions and boundary checks for AI coding agents.
-- Featured in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#sovereignty-boundary-gates--local-only-repos) for its isolated `site/` root and intentional publication boundary.
+- Featured in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) for its isolated `site/` root and intentional publication boundary.
 
 ---
 

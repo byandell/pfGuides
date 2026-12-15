@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Hybrid Repository (Python Data Pipeline + Static SQLite-WASM Web Frontend)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#4-hybrid-repository)).
+**Hybrid Repository (Python Data Pipeline + Static SQLite-WASM Web Frontend)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)).
 
 `ResIST` pairs a Python package and offline build pipeline (`pyproject.toml`, `resist/`, `scripts/`) with a browser-based SQLite-WASM (FTS5) resolution search and drafting interface (`pages/`, `src/`), separating local data processing on `main` from compiled public archives on `gh-pages`.
 
@@ -39,7 +39,7 @@ ResIST/
 
 ## AI / `.agents` & Cross-Repo Fit
 
-- Highlighted in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#sovereignty-boundary-gates--local-only-repos) for its separate-branch archive publishing pattern.
+- Highlighted in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) for its separate-branch archive publishing pattern.
 - Coordinates across the `pfGuides` synthetic monorepo by implementing the [Tiered Sovereign Data Framework](../TieredSovereignDataFramework/README.md) and optionally calling [Policy Sentinel](../policy-sentinel/README.md) for citation lookups.
 
 ---

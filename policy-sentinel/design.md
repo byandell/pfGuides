@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Hybrid Repository (Static SPA + Serverless Edge Proxy)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#4-hybrid-repository)).
+**Hybrid Repository (Static SPA + Serverless Edge Proxy)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)).
 
 `policy-sentinel` combines a Preact/TypeScript single-page application built locally to `docs/` for GitHub Pages with a read-only Cloudflare Worker (`worker/`) that proxies keyed government APIs without exposing credentials to the browser.
 
@@ -42,7 +42,7 @@ policy-sentinel/
 
 ## AI / `.agents` & Cross-Repo Fit
 
-- Cited as the hybrid static-SPA + edge-proxy example in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#4-hybrid-repository).
+- Cited as the hybrid static-SPA + edge-proxy example in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/).
 - Its read-only Cloudflare Worker also serves optional citation lookups for sibling tool [ResIST](../ResIST/README.md) and links into [TERRA](../TERRA/README.md) without requiring a shared monorepo.
 
 ---

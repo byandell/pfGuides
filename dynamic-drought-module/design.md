@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Language-Specific App / Hybrid Serverless Web App** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#2-language-specific-package-or-app-repository)).
+**Language-Specific App / Hybrid Serverless Web App** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)).
 
 `dynamic-drought-module` is a full-featured TypeScript/Vite + MapLibre GL JS browser application paired with narrow Cloudflare Workers (`workers/`) for CORS handling and large terrain archive streaming.
 
@@ -45,7 +45,7 @@ dynamic-drought-module/
 ## AI / `.agents` & Cross-Repo Fit
 
 - Includes `llms.txt` and `DEVELOPER.md` so AI coding agents and contributors can quickly discover scripts, schemas, and test suites without scanning the entire codebase.
-- Referenced as the canonical Node/Vite serverless app example in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#2-language-specific-package-or-app-repository) and integrated as a component app under [TERRA](../TERRA/README.md).
+- Referenced as the canonical Node/Vite serverless app example in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) and integrated as a component app under [TERRA](../TERRA/README.md).
 
 ---
 
