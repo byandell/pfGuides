@@ -9,11 +9,11 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless.html` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
 
 ## Response
 
-The [DocumentTools serverless guide](https://byandell.github.io/DocumentTools/github/serverless.html) uses **this repository (`dynamic-drought-module`) as its baseline architecture**: there is no 24/7 application backend. GitHub Actions compiles the TypeScript/Vite app into static files (`dist/`) served from GitHub Pages, and the visitor’s browser runs MapLibre GL JS directly on their GPU.
+The [DocumentTools serverless guide](https://byandell.github.io/DocumentTools/github/serverless/) uses **this repository (`dynamic-drought-module`) as its baseline architecture**: there is no 24/7 application backend. GitHub Actions compiles the TypeScript/Vite app into static files (`dist/`) served from GitHub Pages, and the visitor’s browser runs MapLibre GL JS directly on their GPU.
 
 Within that serverless model, the app accesses web data through **four distinct pathways**:
 

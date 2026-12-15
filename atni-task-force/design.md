@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Hybrid Repository (Local Python Harvesting & Leak Gates + Isolated Static Site)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#4-hybrid-repository)).
+**Hybrid Repository (Local Python Harvesting & Leak Gates + Isolated Static Site)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#4-hybrid-repository)).
 
 `atni-task-force` separates local data harvesting and automated Tier-1 leak verification (`scripts/`, `tests/`, `package.json`) from a gated, static GitHub Pages output directory (`site/`).
 
@@ -39,8 +39,8 @@ atni-task-force/
 ## AI / `.agents` & Cross-Repo Fit
 
 - Ships a dedicated `CLAUDE.md` and `DATA-TIERS.md` at the repo root so AI coding agents immediately respect T0/T1 release boundaries.
-- Cited in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#sovereignty-boundary-gates--local-only-repos) as a reference example of automated leak-gate and isolated-root repository design.
+- Cited in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#sovereignty-boundary-gates--local-only-repos) as a reference example of automated leak-gate and isolated-root repository design.
 
 ---
 
-[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) | [ATNI Task Force](README.md) | [Back to pfGuides](../README.md)
+[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) | [ATNI Task Force](README.md) | [Back to pfGuides](../README.md)

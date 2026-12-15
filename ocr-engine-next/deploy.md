@@ -9,12 +9,12 @@ nav_order: 1
 
 ## Prompt
 
-Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/)
 as a guide, explain concisely how this repo gets deployed.
 
 ## Response
 
-**It is not deployed to the web or GitHub Pages.** Unlike the projects in [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html), `ocr-engine-next` is a private, source-available native Rust engine (`README.md`). It has **no hosted service, no GitHub Pages site, no published crates, and no distributed release binaries** — "deployment" means an Authorized Collaborator clones the repo and builds/runs it locally.
+**It is not deployed to the web or GitHub Pages.** Unlike the projects in [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), `ocr-engine-next` is a private, source-available native Rust engine (`README.md`). It has **no hosted service, no GitHub Pages site, no published crates, and no distributed release binaries** — "deployment" means an Authorized Collaborator clones the repo and builds/runs it locally.
 
 ### Mapped to the `serverless.html` Architecture Matrix
 

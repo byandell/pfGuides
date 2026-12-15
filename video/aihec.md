@@ -6,7 +6,7 @@ nav_order: 4
 
 # AIHEC Series Notes
 
-Series-specific extraction metadata and attribution notes for the three-part AIHEC *Advanced Manufacturing in Tribal Nations* webinar series. For the generic outline page layout, embedded player setup, and outlining workflow, see [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html) in `DocumentTools`.
+Series-specific extraction metadata and attribution notes for the three-part AIHEC *Advanced Manufacturing in Tribal Nations* webinar series. For the generic outline page layout, embedded player setup, and outlining workflow, see [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video/) in `DocumentTools`.
 
 - [Video Summaries](#video-summaries)
 - [Series-Specific Caveats & Attribution](#series-specific-caveats--attribution)

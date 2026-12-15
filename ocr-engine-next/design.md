@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Language-Specific Native Workspace (Local-Only Rust Multi-Crate Engine)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#2-language-specific-package-or-app-repository)).
+**Language-Specific Native Workspace (Local-Only Rust Multi-Crate Engine)** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#2-language-specific-package-or-app-repository)).
 
 `ocr-engine-next` is a private, source-available, strictly offline native Rust workspace (`Cargo.toml` + `crates/`) built so sensitive Tribal-government documents never leave the local workstation. There is no GitHub Pages site or public web deployment.
 
@@ -43,9 +43,9 @@ ocr-engine-next/
 
 ## AI / `.agents` & Cross-Repo Fit
 
-- Cited in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#sovereignty-boundary-gates--local-only-repos) as the canonical **local-only native repository** contrast to web-deployed tools.
+- Cited in [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#sovereignty-boundary-gates--local-only-repos) as the canonical **local-only native repository** contrast to web-deployed tools.
 - Demonstrates why a **synthetic monorepo** beats a single shared monorepo: `ocr-engine-next` stays private with strict offline custody while `pfGuides` documents its architectural patterns alongside public ATNI Climate repos.
 
 ---
 
-[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) | [OCR Engine Next](README.md) | [Back to pfGuides](../README.md)
+[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) | [OCR Engine Next](README.md) | [Back to pfGuides](../README.md)

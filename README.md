@@ -14,12 +14,12 @@ This is a collaboration between Patrick and
 Patrick has influenced my thinking and writing of late.
 We are collaborating on the development of this set of guides that build on his work.
 These contain abstractions of his methods to
-[design GitHub repositories](https://byandell.github.io/DocumentTools/github/design.html),
-[deploy tools without servers via GitHub](https://byandell.github.io/DocumentTools/github/serverless.html),
-[incorporate data sovereignty in a fundamental way into those tools](https://byandell.github.io/DocumentTools/datasci/sovereign.html),
-[access data seamlessly](https://byandell.github.io/DocumentTools/datasci/access.html)
+[design GitHub repositories](https://byandell.github.io/DocumentTools/github/design/),
+[deploy tools without servers via GitHub](https://byandell.github.io/DocumentTools/github/serverless/),
+[incorporate data sovereignty in a fundamental way into those tools](https://byandell.github.io/DocumentTools/datasci/sovereign/),
+[access data seamlessly](https://byandell.github.io/DocumentTools/datasci/access/)
 and
-[harness LLMs](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis).
+[harness LLMs](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis).
 
 - [Synthetic Monorepo Architecture](#synthetic-monorepo-architecture)
 - [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
@@ -29,7 +29,7 @@ and
 
 ## Synthetic Monorepo Architecture
 
-`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#6-synthetic-monorepo)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
+`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#6-synthetic-monorepo)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
 
 ```mermaid
 %%{init: {'theme': 'default'}}%%
@@ -91,12 +91,12 @@ how it keeps material private for sovereignty reasons.
 The following prompts to Gemini 3.8 Flash and 4 Neon in Antigravity
 were used to develop these guides:
 
-- *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+- *Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/)
 as a guide, explain concisely how this repo gets deployed.
 `https://atniclimate.github.io/<tool>/`. Avoid duplication of content. Use mermaid for any flowchart.*
-- *How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) to provide a concise story.*
+- *How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/) to provide a concise story.*
 - *Document in a concise way how this `<tool>` approaches data sovereignty and uses the [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/).*
-- *Using [Document Tools: Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) as a guide, document the repository archetype, folder layout, boundary design, and `.agents` / cross-repo fit of `../<tool>` in `<tool>/design.md` without duplicating `deploy.md`, `access.md`, or `sovereign.md`.*
+- *Using [Document Tools: Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) as a guide, document the repository archetype, folder layout, boundary design, and `.agents` / cross-repo fit of `../<tool>` in `<tool>/design.md` without duplicating `deploy.md`, `access.md`, or `sovereign.md`.*
 - *Check if `../pfGuides/<tool>/deploy.md` needs updates based on recent changes to this repo.*
 
 The first prompt was actually boot-strapped from an initial prompt for the
@@ -135,10 +135,10 @@ The following pages were developed by Brian in the
 [Document Tools](https://github.com/byandell/DocumentTools) resource
 based on discussion with and repos of Patrick along with the guides herein.
 
-- [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html)
-- [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html)
+- [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)
+- [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/)
   - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
-- [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness.html#harness-for-document-content-analysis)
-- [Access Data](https://byandell.github.io/DocumentTools/datasci/access.html)
-- [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign.html)
-- [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video.html)
+- [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis)
+- [Access Data](https://byandell.github.io/DocumentTools/datasci/access/)
+- [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign/)
+- [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video/)

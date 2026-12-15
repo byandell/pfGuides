@@ -9,7 +9,7 @@ nav_order: 3
 
 ## Archetype & Role
 
-**Documentation / Zero-Build Static Specification Repository** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#3-documentation-repository)).
+**Documentation / Zero-Build Static Specification Repository** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#3-documentation-repository)).
 
 `TieredSovereignDataFramework` (TSDF) is a minimal, buildless repository housing both the formal governance specification (`standard/`, `literature/`) and an interactive static site served directly from `main:/docs` with no bundler, package manager, or CI pipeline required.
 
@@ -37,4 +37,4 @@ TieredSovereignDataFramework/
 
 ---
 
-[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) | [Tiered Sovereign Data Framework](README.md) | [Back to pfGuides](../README.md)
+[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) | [Tiered Sovereign Data Framework](README.md) | [Back to pfGuides](../README.md)

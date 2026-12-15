@@ -9,11 +9,11 @@ nav_order: 1
 
 ## Prompt
 
-Using `https://byandell.github.io/DocumentTools/github/serverless.html`, explain concisely how this repo gets deployed to produce `https://atniclimate.github.io/climate-curriculum/`. Avoid duplication of content. Use mermaid for any flowchart.
+Using `https://byandell.github.io/DocumentTools/github/serverless/`, explain concisely how this repo gets deployed to produce `https://atniclimate.github.io/climate-curriculum/`. Avoid duplication of content. Use mermaid for any flowchart.
 
 ## Response
 
-Following the serverless static architecture principles described in [DocumentTools: Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html), this repository operates with **zero application backend server** (no active R/Shiny or Python server). GitHub Pages acts as a high-speed static CDN, and all computation and rendering run entirely on the visitor's device.
+Following the serverless static architecture principles described in [DocumentTools: Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), this repository operates with **zero application backend server** (no active R/Shiny or Python server). GitHub Pages acts as a high-speed static CDN, and all computation and rendering run entirely on the visitor's device.
 
 ---
 

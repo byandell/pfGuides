@@ -9,7 +9,7 @@ nav_order: 4
 
 ## Archetype & Role
 
-**Zero-Build Static / Documentation Portfolio Hub** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html#deployment-design-by-archetype)).
+**Zero-Build Static / Documentation Portfolio Hub** (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/#deployment-design-by-archetype)).
 
 `TERRA` does not house the source code of its nine component tools; instead, it serves as a lightweight static showcase ("command deck") tracking portfolio status, milestones, and embedded previews across the ATNI Climate ecosystem.
 
@@ -36,4 +36,4 @@ TERRA/
 
 ---
 
-[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design.html) | [TERRA](README.md) | [Back to pfGuides](../README.md)
+[Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/) | [TERRA](README.md) | [Back to pfGuides](../README.md)

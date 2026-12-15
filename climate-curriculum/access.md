@@ -9,13 +9,13 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless.html` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
 
 ## Response
 
 **Short answer: it intentionally does not fetch live data over the web at runtime.**
 
-In the taxonomy from [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html), `climate-curriculum` implements **Pattern B: Local Python Generation with Deterministic Quality Gates**. Whereas the baseline `dynamic-drought-module` streams `.pmtiles` and queries live public REST APIs (USGS, NIFC, NOAA) from the browser—and `policy-sentinel` uses a Cloudflare Worker edge proxy for gated APIs—this repository embeds all required data at build time so the workshop runs 100% offline.
+In the taxonomy from [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), `climate-curriculum` implements **Pattern B: Local Python Generation with Deterministic Quality Gates**. Whereas the baseline `dynamic-drought-module` streams `.pmtiles` and queries live public REST APIs (USGS, NIFC, NOAA) from the browser—and `policy-sentinel` uses a Cloudflare Worker edge proxy for gated APIs—this repository embeds all required data at build time so the workshop runs 100% offline.
 
 ### How Data Reaches the Browser
 
@@ -32,4 +32,4 @@ In the taxonomy from [Deploy a Serverless Interactive Website](https://byandell.
 
 ### Why This Architecture
 
-As highlighted in [serverless.html](https://byandell.github.io/DocumentTools/github/serverless.html), pairing a local Python build with native `main:/docs` hosting delivers zero-maintenance web publishing while guaranteeing offline resilience for school Chromebooks in low-connectivity classrooms and preserving Tribal data sovereignty (local `library/` and `private/` folders remain git-ignored, and classroom input never leaves the browser).
+As highlighted in [serverless.html](https://byandell.github.io/DocumentTools/github/serverless/), pairing a local Python build with native `main:/docs` hosting delivers zero-maintenance web publishing while guaranteeing offline resilience for school Chromebooks in low-connectivity classrooms and preserving Tribal data sovereignty (local `library/` and `private/` folders remain git-ignored, and classroom input never leaves the browser).

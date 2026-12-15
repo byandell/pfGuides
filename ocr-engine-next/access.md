@@ -9,7 +9,7 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless.html` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
 
 ## Response
 
@@ -17,7 +17,7 @@ How does this repo access data on the web? Refer to `https://byandell.github.io/
 
 ### How it fits the `serverless.html` story
 
-The [DocumentTools serverless architecture guide](https://byandell.github.io/DocumentTools/github/serverless.html) catalogs five GitHub Pages patterns for client-side web apps — ranging from live public API/PMTiles streaming (`dynamic-drought-module`), to static embedded JSON/SVG sites (*Tiered Sovereign Data Framework*, `climate-curriculum`, `atni-task-force`), to a Cloudflare Worker edge proxy for private API keys (`policy-sentinel`).
+The [DocumentTools serverless architecture guide](https://byandell.github.io/DocumentTools/github/serverless/) catalogs five GitHub Pages patterns for client-side web apps — ranging from live public API/PMTiles streaming (`dynamic-drought-module`), to static embedded JSON/SVG sites (*Tiered Sovereign Data Framework*, `climate-curriculum`, `atni-task-force`), to a Cloudflare Worker edge proxy for private API keys (`policy-sentinel`).
 
 `ocr-engine-next` sits **deliberately outside that web-deployment matrix**, while pushing the guide's **Data Governance & Boundary Enforcement** takeaway to its logical extreme:
 

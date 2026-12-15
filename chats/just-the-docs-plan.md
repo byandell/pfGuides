@@ -11,11 +11,11 @@ Record of `pfGuides`-specific decisions and structure for publishing a searchabl
 For the repeatable Just-the-Docs refactoring workflow (frontmatter conventions, `defaults: layout: default` for Jekyll 4, 3-level hierarchy rules, and link/H1/build validation), see the **`refactor-docs`** skill
 ([`.agents/skills/refactor-docs/SKILL.md`](https://github.com/byandell/DocumentTools/blob/main/.agents/skills/refactor-docs/SKILL.md)
 in
-[DocumentTools Companion Skills](https://byandell.github.io/DocumentTools/AI/skills_companion.html),
+[DocumentTools Companion Skills](https://byandell.github.io/DocumentTools/AI/skills/companion/),
 along with companion guides
-[Refactor Documentation & Navigation](https://byandell.github.io/DocumentTools/prompts/refactor.html)
+[Refactor Documentation & Navigation](https://byandell.github.io/DocumentTools/prompts/refactor/)
 and
-[Configure Just-the-Docs](https://byandell.github.io/DocumentTools/prompts/justthedocs.html).
+[Configure Just-the-Docs](https://byandell.github.io/DocumentTools/prompts/justthedocs/).
 
 ## Approved Decisions
 

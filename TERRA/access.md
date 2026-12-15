@@ -9,11 +9,11 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless.html` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
 
 ## Response
 
-In terms of the patterns in [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html), **TERRA** combines the **Zero-Build** and **Isolated Root (`site/`)** serverless architectures: it runs entirely in the visitor's browser from static files on GitHub Pages, with **zero backend servers and zero external API calls on initial load**.
+In terms of the patterns in [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), **TERRA** combines the **Zero-Build** and **Isolated Root (`site/`)** serverless architectures: it runs entirely in the visitor's browser from static files on GitHub Pages, with **zero backend servers and zero external API calls on initial load**.
 
 ### 1. Serverless Hosting & Isolation
 

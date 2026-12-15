@@ -9,11 +9,11 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless.html` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
 
 ## Response
 
-In the [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless.html) guide, this repository exemplifies **Pattern C: Gated Isolated Root**. Its core design separates **web data harvesting** (done locally in Python) from **web delivery** (static files served from GitHub Pages with **zero external runtime API calls**).
+In the [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/) guide, this repository exemplifies **Pattern C: Gated Isolated Root**. Its core design separates **web data harvesting** (done locally in Python) from **web delivery** (static files served from GitHub Pages with **zero external runtime API calls**).
 
 ```mermaid
 flowchart LR
