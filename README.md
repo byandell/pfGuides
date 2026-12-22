@@ -21,15 +21,19 @@ These contain abstractions of his methods to
 and
 [harness LLMs](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis).
 
-- [Synthetic Monorepo Architecture](#synthetic-monorepo-architecture)
+- [Metarepo & Synthetic Monorepo Architecture](#metarepo--synthetic-monorepo-architecture)
 - [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
 - [Tribal Environmental Resilience and Resource Analytics (TERRA) Components](#tribal-environmental-resilience-and-resource-analytics-terra-components)
 - [Videos](#videos)
 - [Document Tools Pages](#document-tools-pages)
 
-## Synthetic Monorepo Architecture
+## Metarepo & Synthetic Monorepo Architecture
 
-`pfGuides` operates as a **lightweight synthetic monorepo** documentation layer (see [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
+`pfGuides` operates as a **lightweight metarepo** (*synthetic monorepo*) documentation layer (see [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/) and [Add Multi-Folder Workspaces to a Metarepo](https://byandell.github.io/DocumentTools/github/design/workspace/)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
+
+- **Multi-root IDE workspace**: Open [`pfGuides.code-workspace`](pfGuides.code-workspace) in VS Code or Antigravity IDE to attach `pfGuides`, all 9 sibling ATNI Climate repos (`../<tool>`), and `../../DocumentTools` side-by-side.
+- **Agent instructions**: [`AGENTS.md`](AGENTS.md) defines metarepo scope, verification commands, and sovereignty boundaries for AI coding assistants.
+- **Cross-repo status check**: Run `bash scripts/status.sh` (or `bash scripts/status.sh --fetch`) to inspect branch and working-tree status across all sibling repos.
 
 ```mermaid
 %%{init: {'theme': 'default'}}%%
@@ -136,6 +140,8 @@ The following pages were developed by Brian in the
 based on discussion with and repos of Patrick along with the guides herein.
 
 - [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)
+  - [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)
+  - [Add Multi-Folder Workspaces to a Metarepo](https://byandell.github.io/DocumentTools/github/design/workspace/)
 - [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/)
   - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
 - [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis)

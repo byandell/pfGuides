@@ -1,0 +1,49 @@
+{
+  "folders": [
+    {
+      "name": "pfGuides (Metarepo)",
+      "path": "."
+    },
+    {
+      "name": "TERRA",
+      "path": "../TERRA"
+    },
+    {
+      "name": "dynamic-drought-module",
+      "path": "../dynamic-drought-module"
+    },
+    {
+      "name": "policy-sentinel",
+      "path": "../policy-sentinel"
+    },
+    {
+      "name": "ResIST",
+      "path": "../ResIST"
+    },
+    {
+      "name": "TieredSovereignDataFramework",
+      "path": "../TieredSovereignDataFramework"
+    },
+    {
+      "name": "atni-task-force",
+      "path": "../atni-task-force"
+    },
+    {
+      "name": "climate-action-taskforce",
+      "path": "../climate-action-taskforce"
+    },
+    {
+      "name": "climate-curriculum",
+      "path": "../climate-curriculum"
+    },
+    {
+      "name": "ocr-engine-next (Private)",
+      "path": "../ocr-engine-next"
+    },
+    {
+      "name": "DocumentTools",
+      "path": "../../DocumentTools"
+    }
+  ],
+  "settings": {}
+}
