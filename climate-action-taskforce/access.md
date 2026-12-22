@@ -9,11 +9,11 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/) to provide a concise story.
+How does this repo access data on the web? Refer to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/) to provide a concise story.
 
 ## Response
 
-Compared with the data-access patterns in [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), `climate-action-taskforce` makes **zero live external data API calls from the browser**. Instead, it uses **offline web harvesting** during local preparation and **same-origin static JSON loading (with SHA-256 shard verification)** at runtime — avoiding both live public-API coupling (Baseline `dynamic-drought-module`) and serverless edge proxies (Pattern D `policy-sentinel`).
+Compared with the data-access patterns in [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/), `climate-action-taskforce` makes **zero live external data API calls from the browser**. Instead, it uses **offline web harvesting** during local preparation and **same-origin static JSON loading (with SHA-256 shard verification)** at runtime — avoiding both live public-API coupling (Baseline `dynamic-drought-module`) and serverless edge proxies (Pattern D `policy-sentinel`).
 
 ```mermaid
 flowchart LR

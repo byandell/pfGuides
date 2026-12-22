@@ -29,7 +29,7 @@ Guides for **Policy Sentinel** (`policy-sentinel`)—a Preact/TypeScript static 
 <https://byandell.github.io/pfGuides>
 but will only show `<iframe>` text in the GitHub repo.
 See
-[Document Tools: Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed/) for more information.
+[Document Tools: Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/pages/embed/) for more information.
 
 ---
 

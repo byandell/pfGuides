@@ -9,12 +9,12 @@ nav_order: 1
 
 ## Prompt
 
-Using <https://byandell.github.io/DocumentTools/github/serverless/>, explain concisely how this repo gets deployed to produce
+Using <https://byandell.github.io/DocumentTools/github/pages/serverless/>, explain concisely how this repo gets deployed to produce
 <https://atniclimate.github.io/policy-sentinel/>. Avoid duplication of content. Use mermaid for any flowchart.
 
 ## Response
 
-Following the serverless deployment pattern documented in [DocumentTools: Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), this repository deploys without a dedicated 24/7 web application server (such as Shiny, Flask, or Django).
+Following the serverless deployment pattern documented in [DocumentTools: Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/), this repository deploys without a dedicated 24/7 web application server (such as Shiny, Flask, or Django).
 
 Instead, it couples a **static client-side Single-Page Application (SPA) on GitHub Pages** with a **serverless edge proxy (Cloudflare Worker)** to handle external API communication securely.
 

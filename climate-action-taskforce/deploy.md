@@ -13,7 +13,7 @@ Using Document Tools: Deploy a Serverless Interactive Website as a guide, explai
 
 ## Response
 
-This repository deploys **Climate Action Task Force** to `https://atniclimate.github.io/climate-action-taskforce/` as a buildless static web presentation using an **isolated `site/` root + local Python generation + GitHub Actions Pages deployment** (combining **Pattern A+**, **Pattern B**, and **Pattern C** from [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), with validation gates run locally rather than in CI).
+This repository deploys **Climate Action Task Force** to `https://atniclimate.github.io/climate-action-taskforce/` as a buildless static web presentation using an **isolated `site/` root + local Python generation + GitHub Actions Pages deployment** (combining **Pattern A+**, **Pattern B**, and **Pattern C** from [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/), with validation gates run locally rather than in CI).
 
 ## Deployment Flow
 

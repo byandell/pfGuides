@@ -13,7 +13,7 @@ How does this repo access data on the web? Refer to Document Tools: Deploy a Ser
 
 ## Response
 
-In the taxonomy of [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), ResIST sits at the opposite end from the **Baseline** (`dynamic-drought-module`), which streams live public APIs and remote tiles on load. Instead, ResIST is **zero-egress by default** (like Pattern B and the Local-Only Contrast), with **only two user-initiated web touchpoints**—one of which borrows **Pattern D's Cloudflare Worker proxy** (`policy-sentinel`).
+In the taxonomy of [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/), ResIST sits at the opposite end from the **Baseline** (`dynamic-drought-module`), which streams live public APIs and remote tiles on load. Instead, ResIST is **zero-egress by default** (like Pattern B and the Local-Only Contrast), with **only two user-initiated web touchpoints**—one of which borrows **Pattern D's Cloudflare Worker proxy** (`policy-sentinel`).
 
 ### 1. Zero-Egress Core (Workstation & Page Load)
 

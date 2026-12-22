@@ -9,11 +9,11 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/pages/serverless/` documentation to provide a concise story.
 
 ## Response
 
-In the [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/) documentation, `policy-sentinel` is classified as the **Hybrid Edge Proxy** architecture. Because the public app is a static Preact/TypeScript site hosted on GitHub Pages (`main:/docs`, built locally via `npm run demo:build`), it cannot safely hold private API keys or bypass strict CORS restrictions in client-side JavaScript.
+In the [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/) documentation, `policy-sentinel` is classified as the **Hybrid Edge Proxy** architecture. Because the public app is a static Preact/TypeScript site hosted on GitHub Pages (`main:/docs`, built locally via `npm run demo:build`), it cannot safely hold private API keys or bypass strict CORS restrictions in client-side JavaScript.
 
 To solve this without running a traditional backend server, the repo accesses web data through **two complementary paths**:
 

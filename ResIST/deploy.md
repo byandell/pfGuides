@@ -9,11 +9,11 @@ nav_order: 1
 
 ## Prompt
 
-Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/) as a guide, explain concisely how this repo gets deployed. <https://atniclimate.github.io/ResIST/>. Avoid duplication of content. Use mermaid for any flowchart.
+Using [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/) as a guide, explain concisely how this repo gets deployed. <https://atniclimate.github.io/ResIST/>. Avoid duplication of content. Use mermaid for any flowchart.
 
 ## Response
 
-Relative to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/), **ResIST** (`https://atniclimate.github.io/ResIST/`) is a **Local Python Export → `gh-pages` Branch + In-Browser SQLite-WASM** variation: it combines Pattern B's local Python build and Pattern C's TSDF T0 boundary enforcement with an opt-in Pattern D external Worker lookup, while using **no GitHub Actions** and keeping **all corpus bytes off `main`**.
+Relative to [Document Tools: Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/), **ResIST** (`https://atniclimate.github.io/ResIST/`) is a **Local Python Export → `gh-pages` Branch + In-Browser SQLite-WASM** variation: it combines Pattern B's local Python build and Pattern C's TSDF T0 boundary enforcement with an opt-in Pattern D external Worker lookup, while using **no GitHub Actions** and keeping **all corpus bytes off `main`**.
 
 ### Deployment Flow
 

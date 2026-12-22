@@ -9,11 +9,11 @@ nav_order: 1
 
 ## Prompt
 
-Using `https://byandell.github.io/DocumentTools/github/serverless/`, explain concisely how this repo gets deployed to produce `https://atniclimate.github.io/dynamic-drought-module/`. Avoid duplication of content. Use mermaid for any flowchart.
+Using `https://byandell.github.io/DocumentTools/github/pages/serverless/`, explain concisely how this repo gets deployed to produce `https://atniclimate.github.io/dynamic-drought-module/`. Avoid duplication of content. Use mermaid for any flowchart.
 
 ## Response
 
-Based on the architecture detailed in [serverless.html](https://byandell.github.io/DocumentTools/github/serverless/), the **Dynamic Drought Module (DDM)** runs with **zero application backend server** (unlike traditional R Shiny or Python Streamlit apps). Instead, GitHub Pages functions purely as a high-speed static CDN, while client browsers execute the mapping engine, stream vector tiles, and fetch public environmental data directly.
+Based on the architecture detailed in [serverless.html](https://byandell.github.io/DocumentTools/github/pages/serverless/), the **Dynamic Drought Module (DDM)** runs with **zero application backend server** (unlike traditional R Shiny or Python Streamlit apps). Instead, GitHub Pages functions purely as a high-speed static CDN, while client browsers execute the mapping engine, stream vector tiles, and fetch public environmental data directly.
 
 ---
 

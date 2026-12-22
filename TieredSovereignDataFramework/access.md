@@ -9,13 +9,13 @@ nav_order: 2
 
 ## Prompt
 
-How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/serverless/` documentation to provide a concise story.
+How does this repo access data on the web? Refer to `https://byandell.github.io/DocumentTools/github/pages/serverless/` documentation to provide a concise story.
 
 ## Response
 
 ### The Short Story
 
-**This repository does not fetch external data at runtime.** Instead, it follows **Pattern A: Zero-Build Direct Static Authoring** from the [Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/serverless/) guide—serving all interactive content as static, embedded JavaScript objects directly from GitHub Pages (`main:/docs`) with no backend, no build step, and no API calls.
+**This repository does not fetch external data at runtime.** Instead, it follows **Pattern A: Zero-Build Direct Static Authoring** from the [Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/) guide—serving all interactive content as static, embedded JavaScript objects directly from GitHub Pages (`main:/docs`) with no backend, no build step, and no API calls.
 
 ---
 
@@ -30,7 +30,7 @@ How does this repo access data on the web? Refer to `https://byandell.github.io/
    - On `DOMContentLoaded`, `docs/app.js` renders the concentric SVG basin diagram, glossary, evidence cards, and decision tool directly into `docs/index.html` with zero `fetch()` or `XMLHttpRequest` calls.
 
 2. **Direct static delivery via GitHub Pages (Pattern A)**
-   - Per Section 7 of [serverless.html](https://byandell.github.io/DocumentTools/github/serverless/#pattern-a-zero-build-direct-static-authoring-tieredsovereigndataframework), GitHub Pages serves `docs/` (`index.html`, `styles.css`, `app.js`) directly from `main` without GitHub Actions, bundlers, or edge workers.
+   - Per Section 7 of [serverless.html](https://byandell.github.io/DocumentTools/github/pages/serverless/#pattern-a-zero-build-direct-static-authoring-tieredsovereigndataframework), GitHub Pages serves `docs/` (`index.html`, `styles.css`, `app.js`) directly from `main` without GitHub Actions, bundlers, or edge workers.
    - Authoritative Markdown documents (`standard/TSDF-Standard-v0.9.8.md`, `standard/tier-decision-guide.md`, and `literature/*.md`) are not fetched by the web app; they are linked out to GitHub as standard hyperlinks.
 
 3. **The only outbound web requests**
@@ -41,7 +41,7 @@ How does this repo access data on the web? Refer to `https://byandell.github.io/
 
 ### Where It Sits in the Serverless Portfolio
 
-In the [Comparative Architecture Matrix](https://byandell.github.io/DocumentTools/github/serverless/#comparative-architecture-matrix), this repo represents the lightest end of the serverless spectrum:
+In the [Comparative Architecture Matrix](https://byandell.github.io/DocumentTools/github/pages/serverless/#comparative-architecture-matrix), this repo represents the lightest end of the serverless spectrum:
 
 | Architecture | Example Repo | Web Data Access |
 | :--- | :--- | :--- |

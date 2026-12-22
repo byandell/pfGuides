@@ -53,7 +53,7 @@ The videos are embedded in each outline page (Cmd/Ctrl-click to open on YouTube)
 Click any timestamp below the embedded player to begin at that section.
 In the GitHub repo view, the `<iframe>` embedding is not rendered and timestamp links open YouTube directly.
 See more about how to
-[Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/embed/).
+[Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/pages/embed/).
 
 ---
 

@@ -9,11 +9,11 @@ nav_order: 1
 
 ## Prompt
 
-Using `https://byandell.github.io/DocumentTools/github/serverless/`, explain concisely how this repo gets deployed to produce `https://atniclimate.github.io/TieredSovereignDataFramework/`. Avoid duplication of content. Use mermaid for any flowchart.
+Using `https://byandell.github.io/DocumentTools/github/pages/serverless/`, explain concisely how this repo gets deployed to produce `https://atniclimate.github.io/TieredSovereignDataFramework/`. Avoid duplication of content. Use mermaid for any flowchart.
 
 ## Response
 
-The deployment model for [TieredSovereignDataFramework](https://github.com/atniclimate/TieredSovereignDataFramework) follows **Pattern A: Zero-Build Direct Static Authoring** in the [DocumentTools Serverless Guide](https://byandell.github.io/DocumentTools/github/serverless/), using GitHub Pages' direct `/docs` deployment path rather than an automated Node.js/Vite CI pipeline.
+The deployment model for [TieredSovereignDataFramework](https://github.com/atniclimate/TieredSovereignDataFramework) follows **Pattern A: Zero-Build Direct Static Authoring** in the [DocumentTools Serverless Guide](https://byandell.github.io/DocumentTools/github/pages/serverless/), using GitHub Pages' direct `/docs` deployment path rather than an automated Node.js/Vite CI pipeline.
 
 ---
 
