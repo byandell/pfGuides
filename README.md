@@ -90,7 +90,7 @@ while using a data sovereignty framework.
 
 Websites are `https://atniclimate.github.io/<tool>/`;
 repositories are `https://github.com/atniclimate/<tool>/`;
-guides live in folders of this repo as `<tool>/README.md` and `<tool>/[topic].md` files.
+guides live in folders of this repo as `<tool>/README.md` and `<tool>/<topic>.md` files.
 One tool,
 [ocr-engine-next](ocr-engine-next/),
 is not included in the above table as it is a private repo.
