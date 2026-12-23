@@ -10,6 +10,7 @@ Guides associated with
 projects with <https://github.com/atniclimate/>.
 This is a collaboration between Patrick and
 [Brian Yandell](https://byandell.github.io/).
+See [byandell.github.io/pfGuides](https://byandell.github.io/pfGuides/).
 
 Patrick has influenced my thinking and writing of late.
 We are collaborating on the development of this set of guides that build on his work.
@@ -21,15 +22,19 @@ These contain abstractions of his methods to
 and
 [harness LLMs](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis).
 
-- [Metarepo & Synthetic Monorepo Architecture](#metarepo--synthetic-monorepo-architecture)
+- [Metarepo Architecture](#metarepo-architecture)
 - [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
 - [Tribal Environmental Resilience and Resource Analytics (TERRA) Components](#tribal-environmental-resilience-and-resource-analytics-terra-components)
 - [Videos](#videos)
 - [Document Tools Pages](#document-tools-pages)
 
-## Metarepo & Synthetic Monorepo Architecture
+## Metarepo Architecture
 
-`pfGuides` operates as a **lightweight metarepo** (*synthetic monorepo*) documentation layer (see [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/) and [Add Multi-Folder Workspaces to a Metarepo](https://byandell.github.io/DocumentTools/github/design/workspace/)): each ATNI Climate tool keeps its own independent repository, Git history, and public/private sovereignty boundary, while `pfGuides` inspects them to synthesize per-tool guides and feeds reusable patterns up into [DocumentTools](https://byandell.github.io/DocumentTools/).
+`pfGuides` operates as a **lightweight metarepo** (*synthetic monorepo*) documentation layer (see [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)).
+Each ATNI Climate tool has its own independent repository, Git history, and public/private sovereignty boundary
+maintained by Patrick and ATNI.
+`pfGuides` inspects these repos to synthesize per-tool guides and feeds reusable patterns up into
+[DocumentTools](https://byandell.github.io/DocumentTools/).
 
 - **Multi-root IDE workspace**: Open [`pfGuides.code-workspace`](pfGuides.code-workspace) in VS Code or Antigravity IDE to attach `pfGuides`, all 9 sibling ATNI Climate repos (`../<tool>`), and `../../DocumentTools` side-by-side.
 - **Agent instructions**: [`AGENTS.md`](AGENTS.md) defines metarepo scope, verification commands, and sovereignty boundaries for AI coding assistants.
