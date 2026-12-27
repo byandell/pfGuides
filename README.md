@@ -54,7 +54,7 @@ flowchart TB
   subgraph PFG["pfGuides Hub"]
     direction LR
     GUIDES["Per-Tool Guides: design, deploy, access, sovereign"]
-    TOPICS["Topic Roadmaps: topics/{design,deploy,access,sovereign}"]
+    TOPICS["Topic Roadmaps: design, deploy, access, sovereign + harness, gates, provenance, ui"]
     VOUT["Video Outlines & Embedded Player"]
   end
 
@@ -146,7 +146,7 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 The following generalized pages were developed by Brian in the
 [Document Tools](https://github.com/byandell/DocumentTools) resource
 based on discussion with and repos of Patrick along with the guides herein.
-For portfolio-specific summaries comparing all nine ATNI Climate tools across these same four topics, see [Topic Roadmaps](topics/README.md) ([Repository Design](topics/design.md), [Deploy](topics/deploy.md), [Data Access](topics/access.md), [Data Sovereignty](topics/sovereign.md)).
+For portfolio-specific summaries comparing all nine ATNI Climate tools across core and cross-cutting topics, see [Topic Roadmaps](topics/README.md) ([Repository Design](topics/design.md), [Deploy](topics/deploy.md), [Data Access](topics/access.md), [Data Sovereignty](topics/sovereign.md), [AI & Execution Harnesses](topics/harness.md), [Quality Gates & Verification](topics/gates.md), [Licensing & Provenance](topics/provenance.md), and [Design System & Accessibility](topics/ui.md)).
 
 - [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)
   - [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)

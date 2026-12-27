@@ -8,13 +8,14 @@ has_children: true
 
 Cross-tool synthesis and roadmaps for the nine [ATNI Climate](https://github.com/atniclimate/) repositories documented in `pfGuides`. Each topic page summarizes and compares the per-tool guides (`<tool>/<topic>.md`) and bridges them to the generalized reference handbooks in [DocumentTools](https://byandell.github.io/DocumentTools/).
 
-- [Four Topic Roadmaps](#four-topic-roadmaps)
-- [Portfolio Coverage Matrix (9 Tools × 4 Topics)](#portfolio-coverage-matrix-9-tools--4-topics)
+- [Core Topic Roadmaps (Backed by `<tool>/<topic>.md`)](#core-topic-roadmaps-backed-by-tooltopicmd)
+- [Cross-Cutting Topic Roadmaps (`topics/` Synthesis)](#cross-cutting-topic-roadmaps-topics-synthesis)
+- [Portfolio Coverage Matrix (9 Tools × 4 Core Topics)](#portfolio-coverage-matrix-9-tools--4-core-topics)
 - [How Topics Complement `DocumentTools`](#how-topics-complement-documenttools)
 
 ---
 
-## Four Topic Roadmaps
+## Core Topic Roadmaps (Backed by `<tool>/<topic>.md`)
 
 | Order | Topic | Portfolio Focus | Abstracted `DocumentTools` Companion |
 | :--- | :--- | :--- | :--- |
@@ -25,7 +26,20 @@ Cross-tool synthesis and roadmaps for the nine [ATNI Climate](https://github.com
 
 ---
 
-## Portfolio Coverage Matrix (9 Tools × 4 Topics)
+## Cross-Cutting Topic Roadmaps (`topics/` Synthesis)
+
+These four roadmaps synthesize recurring engineering and governance patterns across all nine repositories without duplicating thin per-tool stubs:
+
+| Order | Topic | Portfolio Focus | Related Guides |
+| :--- | :--- | :--- | :--- |
+| 5 | **[AI & Execution Harnesses](harness.md)** | Agent harnesses (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `llms.txt`, AI logs) and deterministic execution harnesses (`ocr-engine-next`, `ResIST`, `atni-task-force`) | [What is an AI Harness?](https://byandell.github.io/DocumentTools/AI/harness/), [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis) |
+| 6 | **[Quality Gates & Verification](gates.md)** | Multi-stage verification: pre-commit hooks, static leak scanners, CI gates, live post-deploy probes, and browser SHA-256 checks | [Deploy](deploy.md), [Data Sovereignty](sovereign.md) |
+| 7 | **[Licensing & Provenance](provenance.md)** | Noncommercial/stewardship licenses, `CITATION.cff`, attribution notices, non-inference rules, and IEEE 2890-2025 provenance | [Data Sovereignty](sovereign.md), [TSDF](https://atniclimate.github.io/TieredSovereignDataFramework/) |
+| 8 | **[Design System & Accessibility](ui.md)** | Shared ATNI typography & editorial style, WCAG 2.2 AA / axe audits, presenter/classroom modes, and low-connectivity UX | [Data Access](access.md), [Quality Gates & Verification](gates.md) |
+
+---
+
+## Portfolio Coverage Matrix (9 Tools × 4 Core Topics)
 
 Prefer to browse by repository instead of by topic? See [Tool Guides](../tools.md).
 
