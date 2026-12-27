@@ -2,7 +2,7 @@
 title: Repository Design
 parent: Tiered Sovereign Data Framework
 grand_parent: Tool Guides
-nav_order: 3
+nav_order: 4
 ---
 
 # Tiered Sovereign Data Framework: Repository Design

@@ -2,7 +2,7 @@
 title: Repository Design
 parent: Climate Curriculum
 grand_parent: Tool Guides
-nav_order: 3
+nav_order: 4
 ---
 
 # Climate Change Curriculum: Repository Design

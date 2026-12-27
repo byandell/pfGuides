@@ -16,6 +16,7 @@ Guides for the **Climate Change Curriculum** (`climate-curriculum`)—an offline
 
 - [Deploy](deploy.md) — Local Python generator, deterministic quality gates, and native `main:/docs` publishing.
 - [Data Access](access.md) — Build-time asset/map inlining, browser-only `localStorage`, and zero runtime network calls.
+- [Data Sovereignty](sovereign.md) — Tribal ownership and consent rules, local `library/`/`private/` isolation, and `tools/check.py` zero-egress enforcement.
 - [Repository Design](design.md) — Hybrid Python generator + offline `main:/docs` layout, `CLAUDE.md`, and `library/`/`private/` exclusions.
 
 ## Embedded Website

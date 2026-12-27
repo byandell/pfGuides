@@ -23,6 +23,7 @@ and
 [harness LLMs](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis).
 
 - [Metarepo Architecture](#metarepo-architecture)
+- [Topic Roadmaps](topics/README.md)
 - [Guides to Public Tools and Frameworks](#guides-to-public-tools-and-frameworks)
 - [Tribal Environmental Resilience and Resource Analytics (TERRA) Components](#tribal-environmental-resilience-and-resource-analytics-terra-components)
 - [Videos](#videos)
@@ -53,6 +54,7 @@ flowchart TB
   subgraph PFG["pfGuides Hub"]
     direction LR
     GUIDES["Per-Tool Guides: design, deploy, access, sovereign"]
+    TOPICS["Topic Roadmaps: topics/{design,deploy,access,sovereign}"]
     VOUT["Video Outlines & Embedded Player"]
   end
 
@@ -65,7 +67,8 @@ flowchart TB
   PUB -->|"inspect layouts & pipelines"| GUIDES
   PRIV -->|"document offline custody"| GUIDES
   VID -->|"extract captions & timestamps"| VOUT
-  GUIDES -->|"distill cross-repo patterns"| DOCS
+  GUIDES -->|"synthesize across 9 tools"| TOPICS
+  TOPICS -->|"distill cross-repo patterns"| DOCS
   VOUT -->|"distill outlining workflow"| DOCS
   DOCS -.->|"prompts & conventions"| PFG
   SKILLS -.->|"reusable agent runbooks"| PFG
@@ -140,9 +143,10 @@ The [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovere
 
 ## Document Tools Pages
 
-The following pages were developed by Brian in the
+The following generalized pages were developed by Brian in the
 [Document Tools](https://github.com/byandell/DocumentTools) resource
 based on discussion with and repos of Patrick along with the guides herein.
+For portfolio-specific summaries comparing all nine ATNI Climate tools across these same four topics, see [Topic Roadmaps](topics/README.md) ([Repository Design](topics/design.md), [Deploy](topics/deploy.md), [Data Access](topics/access.md), [Data Sovereignty](topics/sovereign.md)).
 
 - [Design a GitHub Repository](https://byandell.github.io/DocumentTools/github/design/)
   - [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)

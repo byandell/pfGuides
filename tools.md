@@ -7,7 +7,7 @@ permalink: /tools/
 
 # Tool Guides
 
-Architecture, deployment, data access, and data sovereignty guides for Patrick Freeland's [ATNI Climate](https://github.com/atniclimate/) tools and frameworks.
+Architecture, deployment, data access, and data sovereignty guides for Patrick Freeland's [ATNI Climate](https://github.com/atniclimate/) tools and frameworks. Prefer to compare across all nine repositories by topic? See [Topic Roadmaps](topics/README.md).
 
 ## Public Tools & Frameworks
 

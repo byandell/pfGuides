@@ -16,6 +16,7 @@ Guides for the **Tiered Sovereign Data Framework (TSDF)** (`TieredSovereignDataF
 
 - [Deploy](deploy.md) — Direct static authoring in `docs/` with native GitHub Pages publishing.
 - [Data Access](access.md) — Embedded static JavaScript data structures rendered client-side with zero runtime API calls.
+- [Data Sovereignty](sovereign.md) — The TSDF v0.9.8 four-tier standard (T0–T3), AI/ML restrictions, and CC BY-NC-SA 4.0 governance notice.
 - [Repository Design](design.md) — Zero-build documentation & specification layout (`docs/`, `standard/`, `literature/`) with `CITATION.cff`.
 
 ## Embedded Website
