@@ -18,6 +18,7 @@ Guides for the **Climate Change Curriculum** (`climate-curriculum`)—an offline
 - [Data Access](access.md) — Build-time asset/map inlining, browser-only `localStorage`, and zero runtime network calls.
 - [Data Sovereignty](sovereign.md) — Tribal ownership and consent rules, local `library/`/`private/` isolation, and `tools/check.py` zero-egress enforcement.
 - [Repository Design](design.md) — Hybrid Python generator + offline `main:/docs` layout, `CLAUDE.md`, and `library/`/`private/` exclusions.
+- [AI & Execution Harness](harness.md) — `CLAUDE.md` precedence/voice rules, `.claude/` project skills (`cc-release-check`), and offline `build.py`/`check.py`/`probe.js` harness.
 
 ## Embedded Website
 

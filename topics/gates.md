@@ -6,7 +6,7 @@ nav_order: 6
 
 # Quality Gates & Verification Roadmap
 
-Portfolio-wide map of deterministic pre-commit hooks, local boundary scripts, CI checks, and post-deploy live audits across all nine ATNI Climate repositories. Complements [Deploy Roadmap](deploy.md) and [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/) by focusing specifically on *how correctness, sovereignty boundaries, and live health are verified*.
+Portfolio-wide map of deterministic pre-commit hooks, local boundary scripts, CI checks, and post-deploy live audits across all nine ATNI Climate repositories. Complements [Quality Gates & Post-Deploy Verification](https://byandell.github.io/DocumentTools/github/pages/gates/) in `DocumentTools`, [Deploy Roadmap](deploy.md), and [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/).
 
 - [Multi-Stage Verification Flow](#multi-stage-verification-flow)
 - [Verification Matrix Across All 9 Tools](#verification-matrix-across-all-9-tools)

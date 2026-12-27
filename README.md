@@ -152,6 +152,7 @@ For portfolio-specific summaries comparing all nine ATNI Climate tools across co
   - [Design a Metarepo](https://byandell.github.io/DocumentTools/github/design/metarepo/)
   - [Add Multi-Folder Workspaces to a Metarepo](https://byandell.github.io/DocumentTools/github/design/workspace/)
 - [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/)
+  - [Quality Gates & Post-Deploy Verification](https://byandell.github.io/DocumentTools/github/pages/gates/)
   - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
 - [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis)
 - [Access Data](https://byandell.github.io/DocumentTools/datasci/access/)

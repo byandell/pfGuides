@@ -15,6 +15,7 @@ Guides for **`ocr-engine-next`**—a private, local-first, strictly offline Rust
 - [Data Access](access.md) — Zero runtime network access, compile-time crate bans, and no-egress tests.
 - [Data Sovereignty](sovereign.md) — Offline custody, synthetic-only repository fixtures, and sovereignty guards.
 - [Repository Design](design.md) — Local-only Rust workspace (`Cargo.toml`, `crates/`, `deny.toml`), read-only CI, and strict local custody.
+- [AI & Execution Harness](harness.md) — 11-part local document-analysis harness (`doctor`, `preflight`, SHA-256 work keys, staged commit markers, and evaluation schemas).
 
 ---
 

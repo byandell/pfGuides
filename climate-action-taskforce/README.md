@@ -18,6 +18,7 @@ Guides for the **Climate Action Task Force** (`climate-action-taskforce`)—a bu
 - [Data Access](access.md) — Offline authoring-time web fetches and same-origin frozen JSON loading with runtime SHA-256 shard verification.
 - [Data Sovereignty](sovereign.md) — Strict T0 public scope, zero surveillance, provenance qualification, and interactive TSDF presentation.
 - [Repository Design](design.md) — Hybrid Python report pipeline + isolated `site/` root, `AGENTS.md`, and local source exclusions.
+- [AI & Execution Harness](harness.md) — `AGENTS.md` multi-agent orchestration rules, SHA-256 authoring receipts, and targeted local verification harness.
 
 ## Embedded Website
 

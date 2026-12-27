@@ -29,6 +29,18 @@ Topics (topics/README.md, nav_order: 3)
 └── Design System & Accessibility (topics/ui.md, nav_order: 8)  [Cross-Cutting]
 ```
 
+## Follow-On Evolution: Selective `<tool>/harness.md` & `DocumentTools` Updates
+
+After completing the four cross-cutting roadmaps, a follow-on review approved three targeted phases:
+
+- **Phase A (`pfGuides` — selective `<tool>/harness.md`)**: Keep `gates`, `provenance`, and `ui` as `topics/`-only to avoid duplicating `deploy.md`/`sovereign.md`, and add per-tool `harness.md` (`nav_order: 5`) only for the four repositories with deep, distinct harness mechanics: [ocr-engine-next](../ocr-engine-next/harness.md), [atni-task-force](../atni-task-force/harness.md), [climate-curriculum](../climate-curriculum/harness.md), and [climate-action-taskforce](../climate-action-taskforce/harness.md).
+- **Phase B (`DocumentTools` distillation)**:
+  - Expanded `AI/harness.md` with an **Agent Harnesses vs. Execution Harnesses** cross-repo synthesis.
+  - Added `github/pages/gates.md` (**Quality Gates & Post-Deploy Verification**) generalizing the 4-stage verification model.
+  - Expanded `datasci/sovereign.md` with a searchable **Stewardship Licensing, Citation & Provenance** section (keeping provenance discoverable inside `sovereign.md` rather than splitting into a separate file).
+  - Added an **Offline-First & Accessible Static UX** subsection to `github/pages/serverless.md`.
+- **Phase C (`pfGuides` back-links & `chats/` index)**: Linked the new/expanded `DocumentTools` guides from `README.md` and `topics/{README,harness,gates,provenance,ui}.md`, and organized [chats/README.md](README.md) as a structured decision log.
+
 ---
 
 [Back to Chats](README.md) | [Topics](../topics/README.md) | [Back to pfGuides](../README.md)

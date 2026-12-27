@@ -28,14 +28,14 @@ Cross-tool synthesis and roadmaps for the nine [ATNI Climate](https://github.com
 
 ## Cross-Cutting Topic Roadmaps (`topics/` Synthesis)
 
-These four roadmaps synthesize recurring engineering and governance patterns across all nine repositories without duplicating thin per-tool stubs:
+These four roadmaps synthesize recurring engineering and governance patterns across all nine repositories (with selective per-tool `harness.md` deep dives for `ocr-engine-next`, `atni-task-force`, `climate-curriculum`, and `climate-action-taskforce`):
 
-| Order | Topic | Portfolio Focus | Related Guides |
+| Order | Topic | Portfolio Focus | Related `DocumentTools` & Topic Guides |
 | :--- | :--- | :--- | :--- |
 | 5 | **[AI & Execution Harnesses](harness.md)** | Agent harnesses (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `llms.txt`, AI logs) and deterministic execution harnesses (`ocr-engine-next`, `ResIST`, `atni-task-force`) | [What is an AI Harness?](https://byandell.github.io/DocumentTools/AI/harness/), [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis) |
-| 6 | **[Quality Gates & Verification](gates.md)** | Multi-stage verification: pre-commit hooks, static leak scanners, CI gates, live post-deploy probes, and browser SHA-256 checks | [Deploy](deploy.md), [Data Sovereignty](sovereign.md) |
-| 7 | **[Licensing & Provenance](provenance.md)** | Noncommercial/stewardship licenses, `CITATION.cff`, attribution notices, non-inference rules, and IEEE 2890-2025 provenance | [Data Sovereignty](sovereign.md), [TSDF](https://atniclimate.github.io/TieredSovereignDataFramework/) |
-| 8 | **[Design System & Accessibility](ui.md)** | Shared ATNI typography & editorial style, WCAG 2.2 AA / axe audits, presenter/classroom modes, and low-connectivity UX | [Data Access](access.md), [Quality Gates & Verification](gates.md) |
+| 6 | **[Quality Gates & Verification](gates.md)** | Multi-stage verification: pre-commit hooks, static leak scanners, CI gates, live post-deploy probes, and browser SHA-256 checks | [Quality Gates & Post-Deploy Verification](https://byandell.github.io/DocumentTools/github/pages/gates/), [Deploy](deploy.md) |
+| 7 | **[Licensing & Provenance](provenance.md)** | Noncommercial/stewardship licenses, `CITATION.cff`, attribution notices, non-inference rules, and IEEE 2890-2025 provenance | [Stewardship Licensing, Citation & Provenance](https://byandell.github.io/DocumentTools/datasci/sovereign/#stewardship-licensing-citation--provenance), [Data Sovereignty](sovereign.md) |
+| 8 | **[Design System & Accessibility](ui.md)** | Shared ATNI typography & editorial style, WCAG 2.2 AA / axe audits, presenter/classroom modes, and low-connectivity UX | [Offline-First & Accessible Static UX](https://byandell.github.io/DocumentTools/github/pages/serverless/#offline-first--accessible-static-ux), [Data Access](access.md) |
 
 ---
 

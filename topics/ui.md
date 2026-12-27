@@ -6,7 +6,7 @@ nav_order: 8
 
 # Design System & Accessibility Roadmap
 
-Portfolio-wide summary of the shared ATNI Climate visual design system, accessibility verification, presenter/classroom modes, and low-connectivity device ergonomics across all nine repositories. Complements [Data Access Roadmap](access.md) and [Quality Gates & Verification](gates.md).
+Portfolio-wide summary of the shared ATNI Climate visual design system, accessibility verification, presenter/classroom modes, and low-connectivity device ergonomics across all nine repositories. Complements [DocumentTools: Offline-First & Accessible Static UX](https://byandell.github.io/DocumentTools/github/pages/serverless/#offline-first--accessible-static-ux), [Data Access Roadmap](access.md), and [Quality Gates & Verification](gates.md).
 
 - [Shared ATNI Climate Design System](#shared-atni-climate-design-system)
 - [UI, Accessibility & Device Matrix Across All 9 Tools](#ui-accessibility--device-matrix-across-all-9-tools)

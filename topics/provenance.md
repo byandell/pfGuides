@@ -6,7 +6,7 @@ nav_order: 7
 
 # Licensing & Provenance Roadmap
 
-Portfolio-wide summary of software/content licenses, citation metadata, attribution notices, and record-level provenance practices across all nine ATNI Climate repositories. Complements [Data Sovereignty Roadmap](sovereign.md) and [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign/) by tracking how reuse rights and source authority are documented in code and exports.
+Portfolio-wide summary of software/content licenses, citation metadata, attribution notices, and record-level provenance practices across all nine ATNI Climate repositories. Complements [Data Sovereignty Roadmap](sovereign.md) and [DocumentTools: Stewardship Licensing, Citation & Provenance](https://byandell.github.io/DocumentTools/datasci/sovereign/#stewardship-licensing-citation--provenance).
 
 - [Licensing & Provenance Matrix Across All 9 Tools](#licensing--provenance-matrix-across-all-9-tools)
 - [Recurring Provenance & Non-Inference Patterns](#recurring-provenance--non-inference-patterns)

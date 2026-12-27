@@ -18,6 +18,7 @@ Guides for the **ATNI Task Force** (`atni-task-force`) static site—a gated iso
 - [Data Access](access.md) — Build-time data pulls vs. static, same-origin runtime delivery.
 - [Data Sovereignty](sovereign.md) — Tiered Sovereign Data Framework enforcement and T0/T1 release boundary gates.
 - [Repository Design](design.md) — Hybrid Python/Node gated layout, `DATA-TIERS.md`, `CLAUDE.md`, and T1 `.gitignore` exclusions.
+- [AI & Execution Harness](harness.md) — `CLAUDE.md` tier/AI-screening rules, `AI-PROCESSING-LOG.md`, and `rebuild_all.py --check` staleness harness.
 
 ## Embedded Website
 
