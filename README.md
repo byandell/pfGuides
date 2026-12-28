@@ -20,7 +20,7 @@ These contain abstractions of his methods to
 [incorporate data sovereignty in a fundamental way into those tools](https://byandell.github.io/DocumentTools/datasci/sovereign/),
 [access data seamlessly](https://byandell.github.io/DocumentTools/datasci/access/)
 and
-[harness LLMs](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis).
+[harness LLMs](https://byandell.github.io/DocumentTools/AI/tools/harness/#harness-for-document-content-analysis).
 
 - [Metarepo Architecture](#metarepo-architecture)
 - [Topic Roadmaps](topics/README.md)
@@ -154,7 +154,7 @@ For portfolio-specific summaries comparing all nine ATNI Climate tools across co
 - [Deploy a Serverless Interactive Website](https://byandell.github.io/DocumentTools/github/pages/serverless/)
   - [Quality Gates & Post-Deploy Verification](https://byandell.github.io/DocumentTools/github/pages/gates/)
   - [Severless Slide Deck](https://byandell.github.io/DocumentTools/quarto/serverless.html)
-- [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis)
+- [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/tools/harness/#harness-for-document-content-analysis)
 - [Access Data](https://byandell.github.io/DocumentTools/datasci/access/)
 - [Data Sovereignty in Practice](https://byandell.github.io/DocumentTools/datasci/sovereign/)
 - [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video/)

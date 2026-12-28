@@ -11,7 +11,7 @@ Record of approved decisions for adding four cross-cutting, `topics/`-only roadm
 ## Approved Decisions
 
 - **`topics/`-only syntheses**: Keep per-tool folders (`<tool>/`) focused on the four core guides (`deploy`, `access`, `sovereign`, `design`) while synthesizing four cross-cutting engineering and governance themes solely in `topics/`.
-- **Focused naming (`harness.md`)**: Use `harness.md` (`AI & Execution Harnesses`) rather than `ai.md` to align directly with [DocumentTools: What is an AI Harness?](https://byandell.github.io/DocumentTools/AI/harness/) and [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis), covering both agent/LLM harnesses and deterministic execution harnesses.
+- **Focused naming (`harness.md`)**: Use `harness.md` (`AI & Execution Harnesses`) rather than `ai.md` to align directly with [DocumentTools: What is an AI Harness?](https://byandell.github.io/DocumentTools/AI/tools/harness/) and [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/tools/harness/#harness-for-document-content-analysis), covering both agent/LLM harnesses and deterministic execution harnesses.
 - **Empirical sibling verification**: Verified root `LICENSE` headers across the public sibling repos (confirming `PolyForm Noncommercial 1.0.0`, `DDM Community License 1.0`, `CC BY-NC-SA 4.0`, `All rights reserved`, and the three public repos currently without a root `LICENSE` file) along with `atni-task-force/CLAUDE.md` and `climate-action-taskforce/AGENTS.md`, while respecting the `ocr-engine-next` sovereignty boundary.
 - **Plan archive**: Recorded here in `chats/topics-expansion.md` alongside [Topics Roadmap Plan](topics-roadmap-plan.md).
 

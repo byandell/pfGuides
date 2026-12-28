@@ -7,7 +7,7 @@ nav_order: 5
 
 # OCR Engine Next: Execution & Assurance Harness
 
-`ocr-engine-next` is the portfolio's flagship **local-first execution and assurance harness** (abstracted in [DocumentTools: Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis)). Its defining rule is that **material content must not silently disappear**: if the engine cannot extract, preserve, classify, or publish something, the harness surfaces that outcome explicitly as failure or review evidence.
+`ocr-engine-next` is the portfolio's flagship **local-first execution and assurance harness** (abstracted in [DocumentTools: Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/tools/harness/#harness-for-document-content-analysis)). Its defining rule is that **material content must not silently disappear**: if the engine cannot extract, preserve, classify, or publish something, the harness surfaces that outcome explicitly as failure or review evidence.
 
 ---
 

@@ -6,7 +6,7 @@ nav_order: 5
 
 # AI & Execution Harnesses Roadmap
 
-Portfolio-wide synthesis of **harness engineering** across the nine ATNI Climate repositories — covering both **AI agent harnesses** (instruction files, project skills, and AI governance guardrails) and **deterministic execution harnesses** (preflight, staging, checksums, and recovery so material content never silently disappears). For the conceptual framing and the detailed `ocr-engine-next` content-analysis harness, see [What is an AI Harness?](https://byandell.github.io/DocumentTools/AI/harness/) and [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/harness/#harness-for-document-content-analysis).
+Portfolio-wide synthesis of **harness engineering** across the nine ATNI Climate repositories — covering both **AI agent harnesses** (instruction files, project skills, and AI governance guardrails) and **deterministic execution harnesses** (preflight, staging, checksums, and recovery so material content never silently disappears). For the conceptual framing and the detailed `ocr-engine-next` content-analysis harness, see [What is an AI Harness?](https://byandell.github.io/DocumentTools/AI/tools/harness/) and [Harness for Document Content Analysis](https://byandell.github.io/DocumentTools/AI/tools/harness/#harness-for-document-content-analysis).
 
 - [Two Sides of Harness Engineering in ATNI Climate](#two-sides-of-harness-engineering-in-atni-climate)
 - [Portfolio Harness Matrix Across All 9 Tools](#portfolio-harness-matrix-across-all-9-tools)

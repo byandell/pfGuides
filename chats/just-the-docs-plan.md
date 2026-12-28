@@ -13,9 +13,9 @@ For the repeatable Just-the-Docs refactoring workflow (frontmatter conventions, 
 in
 [DocumentTools Companion Skills](https://byandell.github.io/DocumentTools/AI/skills/companion/),
 along with companion guides
-[Refactor Documentation & Navigation](https://byandell.github.io/DocumentTools/prompts/refactor/)
+[Refactor Documentation & Navigation](https://byandell.github.io/DocumentTools/AI/prompts/refactor/)
 and
-[Configure Just-the-Docs](https://byandell.github.io/DocumentTools/prompts/justthedocs/).
+[Configure Just-the-Docs](https://byandell.github.io/DocumentTools/AI/prompts/justthedocs/).
 
 ## Approved Decisions
 
