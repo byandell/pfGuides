@@ -46,14 +46,11 @@ Connects 37-TCU institutional realities (6/6 teaching loads, net value-add partn
 
 ## Video Creation Notes
 
-See [AIHEC Series Notes](aihec.md) about how these videos were processed.
-See [Document Tools](https://byandell.github.io/DocumentTools) on
-[Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video/).
-The videos are embedded in each outline page (Cmd/Ctrl-click to open on YouTube).
-Click any timestamp below the embedded player to begin at that section.
-In the GitHub repo view, the `<iframe>` embedding is not rendered and timestamp links open YouTube directly.
-See more about how to
-[Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/pages/embed/).
+These outlines were generated using the `video-outline` skill in [DocumentSkills](https://github.com/byandell/DocumentSkills), which captures YouTube metadata and English WebVTT captions locally (`yt-dlp`, `jq`, and normalized ~30-second caption blocks) while excluding raw `.vtt`/`.txt` transcripts from Git and Jekyll builds.
+
+- **Embedded Player & Seeking**: Each outline embeds the YouTube video (`<iframe>`) with in-place timestamp seeking and a live speaker indicator driven by `_includes/head_custom.html` and page `speakers:` frontmatter. Click any timestamp below the player to jump to that section (Cmd/Ctrl-click to open on YouTube). In the GitHub repo view, the `<iframe>` is not rendered and timestamp links open YouTube directly.
+- **Series Details**: See [AIHEC Series Notes](aihec.md) for extraction counts, caption caveats, and attribution for these three videos.
+- **Workflow & Embedding Guides**: See [Document Tools](https://byandell.github.io/DocumentTools) for the [Video Outline Capture Workflow](https://byandell.github.io/DocumentTools/guides/video/) and [Embed Objects in GitHub Pages](https://byandell.github.io/DocumentTools/github/pages/embed/).
 
 ---
 
