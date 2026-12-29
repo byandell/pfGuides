@@ -26,14 +26,8 @@ speakers:
 
 # Advanced Manufacturing in Tribal Nations — Part I
 
-- **Video**: [Advanced Manufacturing In Tribal Nations Part I](https://www.youtube.com/watch?v=EJWq1da3HYc)
-- **Channel**: [American Indian Higher Education Consortium (AIHEC)](https://www.youtube.com/@americanindianhighereducat1437)
-- **Upload Date**: 2024-04-01
-- **Duration**: 1:21:50 (4,910 s)
-- **Caption Source**: YouTube auto-generated English captions (extracted locally; raw transcripts excluded from Git)
-- **Series Navigation**: **Part I** | [Part II](advanced_manufacture2.md) | [Part III](advanced_manufacture3.md) | [Video Hub](README.md)
+Part I of AIHEC's NSF-funded *Advanced Manufacturing in Tribal Nations* webinar series addresses the foundational question **"What is Advanced Manufacturing?"** and contextualizes it specifically for Tribal Colleges and Universities (TCUs) and Indian Country. Host Patrick Freeland and project manager Dr. Stephen Catt frame the three-part series around advancing tribal sovereignty, economic growth, cultural revitalization, and environmental stewardship. Panelists from Sandia National Laboratories (Dr. Stan Atcitty and Dr. Andrew Kustas), the New Collar Network / MIT Fab Lab Santa Fe (Sarah Boisvert), and the National Coalition of Advanced Technology Centers (Craig McAtee) connect Indigenous craftsmanship and language with modern metal 3D printing, Industry 4.0/mechatronics, stackable credentials, and competency-based education. Together, they emphasize that advanced manufacturing is ultimately about **talent, human creativity, and hands-on capability**—offering TCUs and tribal communities accessible, high-value pathways (from digital badges and microfactories to manufacturing sovereignty) without requiring every learner to follow a traditional four-year or PhD track.
 
-- [Executive Summary](#executive-summary)
 - [Embedded Video](#embedded-video)
 - [Speakers & Panelists](#speakers--panelists)
 - [Timestamped Outline](#timestamped-outline)
@@ -42,10 +36,7 @@ speakers:
 - [Acronyms & Terms Glossary](#acronyms--terms-glossary)
 - [Notable Quotes](#notable-quotes)
 - [Connections to `pfGuides`](#connections-to-pfguides)
-
-## Executive Summary
-
-Part I of AIHEC's NSF-funded *Advanced Manufacturing in Tribal Nations* webinar series addresses the foundational question **"What is Advanced Manufacturing?"** and contextualizes it specifically for Tribal Colleges and Universities (TCUs) and Indian Country. Host Patrick Freeland and project manager Dr. Stephen Catt frame the three-part series around advancing tribal sovereignty, economic growth, cultural revitalization, and environmental stewardship. Panelists from Sandia National Laboratories (Dr. Stan Atcitty and Dr. Andrew Kustas), the New Collar Network / MIT Fab Lab Santa Fe (Sarah Boisvert), and the National Coalition of Advanced Technology Centers (Craig McAtee) connect Indigenous craftsmanship and language with modern metal 3D printing, Industry 4.0/mechatronics, stackable credentials, and competency-based education. Together, they emphasize that advanced manufacturing is ultimately about **talent, human creativity, and hands-on capability**—offering TCUs and tribal communities accessible, high-value pathways (from digital badges and microfactories to manufacturing sovereignty) without requiring every learner to follow a traditional four-year or PhD track.
+- [Technical Details](#technical-details)
 
 ## Embedded Video
 
@@ -193,6 +184,15 @@ Part I of AIHEC's NSF-funded *Advanced Manufacturing in Tribal Nations* webinar 
 
 - **Sovereignty Progression**: Connects directly to the sovereignty architecture documented in [TieredSovereignDataFramework](../TieredSovereignDataFramework/README.md)—extending political and data sovereignty to **manufacturing sovereignty** on tribal lands ([01:03:38](https://www.youtube.com/watch?v=EJWq1da3HYc&t=3818s)).
 - **Environmental Resilience & Curriculum**: Aligns with [climate-curriculum](../climate-curriculum/README.md) and [TERRA](../TERRA/README.md) by pairing technical micro-credentials with Indigenous and Environmental Studies ([00:58:28](https://www.youtube.com/watch?v=EJWq1da3HYc&t=3508s)) and linking smart manufacturing to clean energy (CESMII) and circular recycling (REMADE) ([00:54:17](https://www.youtube.com/watch?v=EJWq1da3HYc&t=3257s)).
+
+## Technical Details
+
+- **Video**: [Advanced Manufacturing In Tribal Nations Part I](https://www.youtube.com/watch?v=EJWq1da3HYc)
+- **Channel**: [American Indian Higher Education Consortium (AIHEC)](https://www.youtube.com/@americanindianhighereducat1437)
+- **Upload Date**: 2024-04-01
+- **Duration**: 1:21:50 (4,910 s)
+- **Caption Source**: YouTube auto-generated English captions (extracted locally; raw transcripts excluded from Git)
+- **Series Navigation**: **Part I** | [Part II](advanced_manufacture2.md) | [Part III](advanced_manufacture3.md) | [Video Hub](README.md)
 
 ---
 

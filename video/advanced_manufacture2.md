@@ -26,14 +26,8 @@ speakers:
 
 # Advanced Manufacturing in Tribal Nations — Part II: What Works for Indian Country
 
-- **Video**: [Advanced Manufacturing in Tribal Nations Part II: What Works for Indian Country](https://www.youtube.com/watch?v=lehb7-IMgjE)
-- **Channel**: [American Indian Higher Education Consortium (AIHEC)](https://www.youtube.com/@americanindianhighereducat1437)
-- **Upload Date**: 2024-04-16
-- **Duration**: 1:22:49 (4,969 s)
-- **Caption Source**: YouTube auto-generated English captions (extracted locally; raw transcripts excluded from Git)
-- **Series Navigation**: [Part I](advanced_manufacture1.md) | **Part II** | [Part III](advanced_manufacture3.md) | [Video Hub](README.md)
+Part II of AIHEC's NSF-funded webinar series moves from defining advanced manufacturing (Part I) to examining concrete, working models for Indian Country. Instructor Nick Bitner demonstrates how a small, nimble Tribal College or University (TCU) program—built around ungraded, project-based learning, multi-purpose equipment, real-world prototyping contracts, and an emerging satellite-campus partnership with the University of North Dakota—places students into NASA and National Laboratory internships while solving local community needs. Archytas leaders Karen Cwelch and Ryan Po then present their "microfactory" model (under 2,000 sq. ft. and under \$100,000 investment) to show how tribally owned, for-profit contract manufacturing enterprises can transition communities from *builders* to *thinkers* to *IP creators* while keeping talent and wealth local. Dr. Stephen Catt frames these models within federal reshoring initiatives and the NIST Manufacturing Extension Partnership (MEP) network, arguing that tribal nations can "leapfrog" legacy industrial infrastructure, before panelists conclude with a candid Q&A on grant dependency, faculty burnout, small-TCU startup strategies, and engaging tribal leadership and business development partners.
 
-- [Executive Summary](#executive-summary)
 - [Embedded Video](#embedded-video)
 - [Speakers & Panelists](#speakers--panelists)
 - [Timestamped Outline](#timestamped-outline)
@@ -42,10 +36,7 @@ speakers:
 - [Acronyms & Terms Glossary](#acronyms--terms-glossary)
 - [Notable Quotes](#notable-quotes)
 - [Connections to `pfGuides`](#connections-to-pfguides)
-
-## Executive Summary
-
-Part II of AIHEC's NSF-funded webinar series moves from defining advanced manufacturing (Part I) to examining concrete, working models for Indian Country. Instructor Nick Bitner demonstrates how a small, nimble Tribal College or University (TCU) program—built around ungraded, project-based learning, multi-purpose equipment, real-world prototyping contracts, and an emerging satellite-campus partnership with the University of North Dakota—places students into NASA and National Laboratory internships while solving local community needs. Archytas leaders Karen Cwelch and Ryan Po then present their "microfactory" model (under 2,000 sq. ft. and under \$100,000 investment) to show how tribally owned, for-profit contract manufacturing enterprises can transition communities from *builders* to *thinkers* to *IP creators* while keeping talent and wealth local. Dr. Stephen Catt frames these models within federal reshoring initiatives and the NIST Manufacturing Extension Partnership (MEP) network, arguing that tribal nations can "leapfrog" legacy industrial infrastructure, before panelists conclude with a candid Q&A on grant dependency, faculty burnout, small-TCU startup strategies, and engaging tribal leadership and business development partners.
+- [Technical Details](#technical-details)
 
 ## Embedded Video
 
@@ -178,6 +169,15 @@ Part II of AIHEC's NSF-funded webinar series moves from defining advanced manufa
 
 - **Tribal Sovereignty**: Echoes the governance and ownership principles in [TieredSovereignDataFramework](../TieredSovereignDataFramework/README.md)—from NSF's tribal governing-body authorization rule ([00:17:59](https://www.youtube.com/watch?v=lehb7-IMgjE&t=1079s)) to insisting that manufacturing enterprises and resulting IP remain tribally owned ([01:05:16](https://www.youtube.com/watch?v=lehb7-IMgjE&t=3916s)).
 - **Self-Determination & Capacity Building**: Mirrors the local-first, serverless/low-overhead tooling philosophy across `pfGuides`—microfactories (<2,000 sq. ft.) and remote graduate pathways let tribal nations build technical capacity without relying on external megafactories or leaving their homelands.
+
+## Technical Details
+
+- **Video**: [Advanced Manufacturing in Tribal Nations Part II: What Works for Indian Country](https://www.youtube.com/watch?v=lehb7-IMgjE)
+- **Channel**: [American Indian Higher Education Consortium (AIHEC)](https://www.youtube.com/@americanindianhighereducat1437)
+- **Upload Date**: 2024-04-16
+- **Duration**: 1:22:49 (4,969 s)
+- **Caption Source**: YouTube auto-generated English captions (extracted locally; raw transcripts excluded from Git)
+- **Series Navigation**: [Part I](advanced_manufacture1.md) | **Part II** | [Part III](advanced_manufacture3.md) | [Video Hub](README.md)
 
 ---
 
